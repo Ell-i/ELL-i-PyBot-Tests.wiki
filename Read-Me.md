@@ -9,9 +9,9 @@ The test scripts for the test suites are written using python programming langua
 # Repository Structure
 The git repository for tests itself contains the following folders:
 
-... /test-scripts
-... /test-resources
-... /test-libraries
-... /test-suites
+.. /test-scripts
+.. /test-resources
+.. /test-libraries
+.. /test-suites
 
 The 
