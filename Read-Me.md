@@ -33,4 +33,5 @@ This section describes cloning the above repository structure into your local ma
 The test data in test suites containing different cases and the test scripts written for them in python have been targeted for its usage in Robot Framework Automation Testing. For running the test cases on Robot Framework (RF), you should have RF installed and configured on your local machine. For more information regarding the RF, please visit [Robot Framework](http://www.robotframework.org/)
 
 If you have robot framework installed on your machine, running test cases is as simple as running following on linux terminal window:
+
 pybot TEST_SUITE_NAME.reST
