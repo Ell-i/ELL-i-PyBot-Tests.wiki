@@ -1,4 +1,9 @@
 Conventions about the test cases, scripts and repository structure is discussed in the following sections.
 
 # Test Cases
-Each file in the wiki Pages corresponds to the test suite for Arduino reference libraries, containing several test cases.
+Each file in the wiki Pages (except for 'Home' and 'Read Me' pages) corresponds to the test suites for arduino reference libraries, each containing several test cases. The test data follows one of the robot framework test data syntax, such as re-structured text format (.reST extension) for creating Setting, Variable, Test Case and Keyword tables.
+
+# Test Scripts
+The test scripts for the test suites are written using python programming language '.py extension'.
+
+# Repository Structure 
