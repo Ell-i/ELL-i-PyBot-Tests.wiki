@@ -6,4 +6,12 @@ Each file in the wiki Pages (except for 'Home' and 'Read Me' pages) corresponds 
 # Test Scripts
 The test scripts for the test suites are written using python programming language '.py extension'.
 
-# Repository Structure 
+# Repository Structure
+The git repository for tests itself contains the following folders:
+
+... /test-scripts
+... /test-resources
+... /test-libraries
+... /test-suites
+
+The 
