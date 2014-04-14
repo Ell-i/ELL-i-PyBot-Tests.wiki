@@ -25,4 +25,6 @@ This section describes cloning the above repository structure into your local ma
   Note that for the above git clone, you should have git account and also SSH configured for your git in 
   your local machine. For configuring the git url over ssh, please refer to [SSH configuration] 
   (https://help.github.com/articles/generating-ssh-keys)
+* For cloning the wiki pages for tests, such as cloning /ELL-i-PyBot-Tests.wiki in git repository folder /test-suites, please run the following command:
 
+  git clone git@github.com:Ell-i/ELL-i-PyBot-Tests.wiki.git 
