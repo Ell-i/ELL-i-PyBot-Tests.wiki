@@ -27,4 +27,7 @@ This section describes cloning the above repository structure into your local ma
   (https://help.github.com/articles/generating-ssh-keys)
 * For cloning the wiki pages for tests, such as cloning /ELL-i-PyBot-Tests.wiki in git repository folder /test-suites, please run the following command:
 
-  git clone git@github.com:Ell-i/ELL-i-PyBot-Tests.wiki.git 
+  git clone git@github.com:Ell-i/ELL-i-PyBot-Tests.wiki.git
+
+# Running test cases
+The test data in test suites containing different cases and the test scripts written for them in python have been targeted for its usage in Robot Framework Automation Testing. For running the test cases on Robot Framework (RF), you should have RF installed and configured on your local machine. For more information regarding the RF, please visit [Robot Framework](http://www.robotframework.org/)
