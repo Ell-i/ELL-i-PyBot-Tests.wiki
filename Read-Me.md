@@ -18,7 +18,7 @@ Where the test-suites folder contains sub-folder for its own repository such as:
 
 ## Cloning
 This section describes cloning the above repository structure into your local machine:
-* For cloning the git repository for tests, please run the following command...
+* For cloning the git repository for tests, please run the following command, ...
   git clone git@github.com:Ell-i/ELL-i-PyBot-Tests.git
 
 Note that for the above git clone, you should have git account and also SSH configured for your git in your local machine. For configuring the git url over ssh, please refer to [SSH configuration](https://help.github.com/articles/generating-ssh-keys)
