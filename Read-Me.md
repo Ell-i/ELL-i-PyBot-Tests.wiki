@@ -34,4 +34,4 @@ The test data in test suites containing different cases and the test scripts wri
 
 If you have robot framework installed on your machine, you should change directory to ../ELL-i-PyBot-Tests/test-suites/ELL-i-PyBot-Tests.wiki and running test cases is as simple as running following on linux terminal window:
 
-pybot TEST_SUITE_NAME.reST
+pybot TEST_SUITE_NAME.reST (e.g. pybot TimeMillis.reST)
