@@ -14,4 +14,7 @@ The git repository for tests itself contains the following folders:
 * /test-libraries
 * /test-suites
 
-The 
+Where the test-suites folder contains sub-folder for its own repository such as:
+* /ELL-i-PyBot-Tests.wiki
+
+## Cloning
