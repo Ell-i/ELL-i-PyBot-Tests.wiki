@@ -1,7 +1,7 @@
 Conventions about the test cases, scripts and repository structure is discussed in the following sections.
 
 # Test Suites
-Each file in the wiki Pages (except for 'Home' and 'Read Me' pages) corresponds to the test suites for arduino reference libraries, each containing several test cases. The test data follows one of the robot framework test data syntax, such as re-structured text format (.reST extension) for creating Setting, Variable, Test Case and Keyword tables.
+Each file in the wiki Pages (except for 'Home' and 'Read Me' pages) corresponds to the test suites for arduino reference libraries, each containing several test cases. The test data follows one of the robot framework test data syntax, such as re-structured text format (.rest extension) for creating Setting, Variable, Test Case and Keyword tables.
 
 # Test Scripts
 The test scripts for the test suites are written using python programming language '.py extension'.
@@ -37,3 +37,5 @@ The test data in test suites containing different cases and the test scripts wri
 If you have robot framework installed on your machine, you should change directory to /absolute path to/ELL-i-PyBot-Tests/run-tests/ and running test cases is as simple as running following on linux terminal window:
 
 ./Test_Name (e.g. ./TimeMillis)
+
+For each test suite, a seperate folder with the name of test suite is made in /test-results/ which contains the test result files e.g. log.html, output.xml, report.html.
