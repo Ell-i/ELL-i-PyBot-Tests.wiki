@@ -34,8 +34,10 @@ This section describes cloning the above repository structure into your local ma
 # Running test cases
 The test data in test suites containing different cases and the test scripts written for them in python have been targeted for its usage in Robot Framework Automation Testing. For running the test cases on Robot Framework (RF), you should have RF installed and configured on your local machine. For more information regarding the RF, please visit [Robot Framework](http://www.robotframework.org/)
 
-If you have robot framework installed on your machine, you should change directory to /absolute path to/ELL-i-PyBot-Tests/run-tests/ and running test cases is as simple as running following on linux terminal window:
+If you have robot framework installed on your machine, you should change directory to /absolute path to/ELL-i-PyBot-Tests/run-tests/ and running test cases is as simple as running the scripts on linux terminal window:
 
 ./Test_Name (e.g. ./TimeMillis)
+
+Note: Please change the variable 'TESTPATH' in every script file in folder /run-tests to change to your own absolute test path folder.
 
 For each test suite, a seperate folder with the name of test suite is made in /test-results/ which contains the test result files e.g. log.html, output.xml, report.html.
