@@ -2,7 +2,7 @@
    Setting        Value
 ============== ==========================
 Library        BuiltIn
-Library        ../../test-suites/PinMode
+Library        ${TESTPATH}/PinMode.py
 Test Setup     \ 
 Test Teardown  \
 ============== ==========================

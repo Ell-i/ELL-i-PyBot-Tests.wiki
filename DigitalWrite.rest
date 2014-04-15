@@ -2,7 +2,7 @@
     Setting          Value
 ================ ================================
 Library          BuiltIn
-Library          ../../test-suites/DigitalWrite
+Library          ${TESTPATH}/DigitalWrite.py
 Test Setup       \          
 Test Teardown    \         
 ================ ================================

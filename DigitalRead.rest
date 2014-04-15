@@ -2,7 +2,7 @@
     Setting          Value
 ================ ==============================
 Library          BuiltIn
-Library          ../../test-suites/DigitalRead 
+Library          ${TESTPATH}/DigitalRead.py
 Test Setup       \          
 Test Teardown    \         
 ================ ==============================

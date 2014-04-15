@@ -2,7 +2,7 @@
     Setting          Value
 ================ =============================
 Library          BuiltIn
-Library          ../../test-suites/TimeMicros
+Library          ${TESTPATH}/TimeMicros.py
 Test Setup       \          
 Test Teardown    \         
 ================ =============================
