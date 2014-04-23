@@ -18,6 +18,9 @@ The git repository for tests itself contains the following folders:
 Where the /test-suites folder contains sub-folder for its own repository such as:
 * /ELL-i-PyBot-Tests.wiki
 
+Note:
+For using reST file format, please install docutils package in your linux environment.
+
 ## Cloning
 This section describes cloning the above repository structure into your local machine:
 * For cloning the git repository for tests, please run the following command:
