@@ -15,12 +15,15 @@ cd ~
 mkdir Ell-i
 cd Ell-i
 mkdir Ell-i-Pybot
-git clone URLITÄHÄN
+git clone git@github.com:Ell-i/ELL-i-PyBot-Tests.git
 cd ELL-i-PyBot-Tests
 mkdir test-suites
 cd test-suites
-git clone URLITÄHÄN
+git clone git@github.com:Ell-i/ELL-i-PyBot-Tests.wiki.git
 ```
+
+Note the .wiki. part in latter clone url.
+
 
 # Test Suites
 Each file in the wiki Pages (except for 'Home' and 'Read Me' pages) corresponds to the test suites for arduino reference libraries, each containing several test cases. The test data follows one of the robot framework test data syntax, such as re-structured text format (.rest extension) for creating Setting, Variable, Test Case and Keyword tables.
