@@ -1,5 +1,27 @@
 Conventions about the test cases, scripts and repository structure is discussed in the following sections.
 
+# Prerequisites:
+
+Python package robotframework needs be installed. Python package docutils is also necessary. These can be installed like so:
+```
+sudo pip install robotframework
+sudo pip install docutils
+```
+
+The whole of ELL-i-PyBot-Tests as of now needs be git cloned to a very specific folder structure:
+
+```
+cd ~
+mkdir Ell-i
+cd Ell-i
+mkdir Ell-i-Pybot
+git clone URLITÄHÄN
+cd ELL-i-PyBot-Tests
+mkdir test-suites
+cd test-suites
+git clone URLITÄHÄN
+```
+
 # Test Suites
 Each file in the wiki Pages (except for 'Home' and 'Read Me' pages) corresponds to the test suites for arduino reference libraries, each containing several test cases. The test data follows one of the robot framework test data syntax, such as re-structured text format (.rest extension) for creating Setting, Variable, Test Case and Keyword tables.
 
