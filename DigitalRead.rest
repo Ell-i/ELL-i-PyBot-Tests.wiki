@@ -1,36 +1,26 @@
-================ ==============================
-    Setting          Value
-================ ==============================
+================ ============================== =============
+    Setting          Value							Value
+================ ============================== =============
 Library          BuiltIn
 Library          ${TESTPATH}/DigitalRead.py
-Test Setup       \          
-Test Teardown    \         
-================ ==============================
+Test Setup       Set Pin Mode					${PIN}
+Test Teardown    NONE
+================ ============================== =============
 
 ============== =============
    Variable         Value
 ============== =============
-${PIN}         0
-${HIGH}        1
-${LOW}         0
+${PIN}         ${0}
+${HIGH}        ${true}
+${LOW}         ${false}
 ============== =============
 
-==================== ============= =============== ================
+==================== ================ =============== ================
     Test Case           Action        Argument        Argument
-==================== ============= =============== ================
-Read high from pin   ${HIGH}=      Read High       ${PIN}
-Check high from pin  Check High    ${PIN}          ${HIGH}
-Read low from pin    ${LOW}=       Read Low        ${PIN} 
-Check low from pin   Check Low     ${PIN}          ${LOW} 
-==================== ============= =============== ================
+==================== ================ =============== ================
+Read high from pin   ${high}=         Read High       ${PIN}
+\                    Should Be Equal  ${high}         ${HIGH}
 
-============= ================= ======== =========
-   Keyword    \                 \        \
-============= ================= ======== =========
-Check High    [Arguments]       ${pin}   ${high}
-\             Should Be Equal   ${pin}   ${PIN}
-\             Should Be Equal   ${high}  ${HIGH}
-Check Low     [Arguments]       ${pin}   ${low}
-\             Should Be Equal   ${pin}   ${PIN}
-\             Should Be Equal   ${low}   ${LOW}   
-============= ================= ======== =========
+Read low from pin    ${low}=          Read Low        ${PIN}
+\                    Should Be Equal  ${low}          ${LOW}
+==================== ================ =============== ================

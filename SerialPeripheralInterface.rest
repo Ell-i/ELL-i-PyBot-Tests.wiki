@@ -1,0 +1,47 @@
+================ ==============================
+    Setting          Value
+================ ==============================
+Library          BuiltIn
+Library          ${TESTPATH}/SerialTransmit.py
+Test Setup       Begin SPI
+Test Teardown    End SPI
+================ ==============================
+
+==================== =============
+   Variable              Value    
+==================== =============
+${MSBFIRST}          ${false}
+${LSBFIRST}          ${true}
+${SPI_CLOCK_DIV2}    ${2}
+${SPI_CLOCK_DIV4}    ${4}
+${SPI_CLOCK_DIV8}    ${8}
+${SPI_CLOCK_DIV16}   ${16}
+${SPI_CLOCK_DIV32}   ${32}
+${SPI_CLOCK_DIV64}   ${64}
+${SPI_CLOCK_DIV128}  ${128}
+${SPI_MODE0}         ${0}
+${SPI_MODE1}         ${1}
+${SPI_MODE2}         ${2}
+${SPI_MODE3}         ${3}
+${Val}               ${128}
+==================== =============
+
+=================================== ================ =====================
+    Test Case                           Action           Argument         
+=================================== ================ =====================
+Set Bit Order						Bit Order        ${LSBFIRST}
+									[Setup]			 Begin SPI
+									[Teardown]		 NONE
+
+Set Clock Divider					[Setup]		     NONE
+									[Teardown]		 NONE
+									Clock Divider    ${SPI_CLOCK_DIV8}
+
+Set Data Mode						[Setup]		     NONE
+									[Teardown]		 NONE
+									Data Mode        ${SPI_MODE0}
+
+Transfer Value From SPI             [Setup]		     NONE
+									[Teardown]       End SPI
+									Transfer Value   ${VAL}
+=================================== ================ =====================

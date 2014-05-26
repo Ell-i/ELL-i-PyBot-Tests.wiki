@@ -1,36 +1,28 @@
-================ ================================
-    Setting          Value
-================ ================================
+================ ================================ ==================
+    Setting          Value                              Value
+================ ================================ ==================
 Library          BuiltIn
 Library          ${TESTPATH}/DigitalWrite.py
-Test Setup       \          
-Test Teardown    \         
-================ ================================
+Test Setup       Set Pin Mode					  ${PIN}         
+Test Teardown    NONE       
+================ ================================ ==================
 
 ============== =============
    Variable         Value
 ============== =============
-${PIN}         0
-${HIGH}        1
-${LOW}         0
+${PIN}         ${0}
+${HIGH}        ${true}
+${LOW}         ${false}
 ============== =============
 
-==================== ============= =============== ================
-    Test Case           Action        Argument        Argument
-==================== ============= =============== ================
-Write high to pin    Write High    ${PIN}          ${HIGH}
-Check high from pin  Check High    ${PIN}          ${HIGH}
-Write low to pin     Write Low     ${PIN}          ${LOW}
-Check low from pin   Check Low     ${PIN}          ${LOW} 
-==================== ============= =============== ================
+==================== ================== =============== ================
+    Test Case           Action             Argument        Argument
+==================== ================== =============== ================
+Write high to pin    Write High         ${PIN}          ${HIGH}
+\                    Should Be Equal    ${PIN}          ${0}
+\                    Should Be Equal    ${HIGH}         ${true}
 
-============= ================= ============== ==============
-   Keyword    \                 \              \
-============= ================= ============== ==============
-Check High    [Arguments]       ${pin}         ${highValue}
-\             Should Be Equal   ${pin}         ${PIN}
-\             Should Be Equal   ${highValue}   ${HIGH}
-Check Low     [Arguments]       ${pin}         ${lowValue}
-\             Should Be Equal   ${pin}         ${PIN}
-\             Should Be Equal   ${lowValue}    ${LOW}   
-============= ================= ============== ==============
+Write low to pin     Write Low          ${PIN}          ${LOW}
+\                    Should Be Equal    ${PIN}          ${0}
+\                    Should Be Equal    ${LOW}          ${false}
+==================== ================== =============== ================
