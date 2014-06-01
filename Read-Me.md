@@ -1,6 +1,13 @@
-Conventions about the test cases, scripts and repository structure is discussed in the following sections.
+**Conventions about the test suites, scripts and repository structure are discussed in the following sections.**
 
-# Prerequisites:
+* Environment Setup Prerequisites
+* Folder structure
+* Test Script Repository
+* Wiki Repository
+
+
+
+#### Prerequisites:
 
 Python package robotframework needs be installed. Python package docutils is also necessary. These can be installed like so:
 ```
