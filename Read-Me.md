@@ -60,7 +60,7 @@ mkdir test-suites
 cd test-suites
 git clone git@github.com:Ell-i/ELL-i-PyBot-Tests.wiki.git
 ```
-Note the ***.wiki.*** part in clone URL for wiki pages. Also, the folders, such as ***/test-suites/*** which contains the wiki repository (requires its own commit, pull and push), ***test-results*** which is made locally after running the test suites and ***/arduino-functions/build/*** which contains ****.o & *.so*** files are added to the ***.gitignore*** file, so that they are not committed to the repository and stay local to your machine.
+Note the ***.wiki.*** part in clone URL for wiki pages. Also, the folders, such as ***/test-suites/*** which contains the wiki repository (requires its own commit, pull and push), ***test-results*** which is made locally after running the test suites and ***/arduino-functions/build/*** which contains ***.o*** & ***.so*** files are added to the ***.gitignore*** file, so that they are not committed to the repository and stay local to your machine.
 
 ```
 # ELL-i Robot Framework
