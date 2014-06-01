@@ -1,19 +1,22 @@
-**Conventions about the test suites, scripts and repository structure are discussed in the following sections.**
+# Robot Framework Environment Setup
+Conventions about the test suites, scripts and repository structure are discussed in the following sections.
 
 * Environment Setup Prerequisites
-* Folder structure
-* Test Script Repository
-* Wiki Repository
+* Folder Structure
+* Repository Structure
+* Test Scripts
+* Test Suites
+* Git Cloning
+* Run Tests
 
+### Environment Setup Prerequisites:
 
-
-#### Prerequisites:
-
-Python package robotframework needs be installed. Python package docutils is also necessary. These can be installed like so:
+Python package robot framework needs be installed. Python package docutils is also necessary. These can be installed like so:
 ```
 sudo pip install robotframework
 sudo pip install docutils
 ```
+### Folder Structure
 
 The whole of ELL-i-PyBot-Tests as of now needs be git cloned to a very specific folder structure:
 
@@ -28,18 +31,18 @@ mkdir test-suites
 cd test-suites
 git clone git@github.com:Ell-i/ELL-i-PyBot-Tests.wiki.git
 ```
-
 Note the .wiki. part in latter clone url.
 
-
-# Test Suites
-Each file in the wiki Pages (except for 'Home' and 'Read Me' pages) corresponds to the test suites for arduino reference libraries, each containing several test cases. The test data follows one of the robot framework test data syntax, such as re-structured text format (.rest extension) for creating Setting, Variable, Test Case and Keyword tables.
-
-# Test Scripts
+### Test Scripts
 The test scripts for the test suites are written using python programming language '.py extension'.
 
-# Repository Structure
+### Test Suites
+Each file in the wiki Pages (except for 'Home' and 'Read Me' pages) corresponds to the test suites for Arduino reference libraries, each containing several test cases. The test data follows one of the robot framework test data syntax, such as re-structured text format (.rest extension) for creating Setting, Variable, Test Case and Keyword tables.
+
+### Repository Structure
+
 The git repository for tests itself contains the following folders:
+
 * /run-tests
 * /test-results
 * /test-scripts
@@ -48,12 +51,13 @@ The git repository for tests itself contains the following folders:
 * /test-suites
 
 Where the /test-suites folder contains sub-folder for its own repository such as:
+
 * /ELL-i-PyBot-Tests.wiki
 
-Note:
-For using reST file format, please install docutils package in your linux environment.
+**Note**
+For using *.rest* file format, please install *docutils* package in your Linux Environment.
 
-## Cloning
+### Git Cloning
 This section describes cloning the above repository structure into your local machine:
 * For cloning the git repository for tests, please run the following command:
 
