@@ -60,8 +60,14 @@ mkdir test-suites
 cd test-suites
 git clone git@github.com:Ell-i/ELL-i-PyBot-Tests.wiki.git
 ```
-Note the ***.wiki.*** part in clone URL for wiki pages.
+Note the ***.wiki.*** part in clone URL for wiki pages. Also, the folders, such as ***/test-suites/*** which contains the wiki repository (requires its own commit, pull and push), ***test-results*** which is made locally after running the test suites and ***/arduino-functions/build/*** which contains ****.o & *.so*** files are added to the ***.gitignore*** file, so that they are not committed to the repository and stay local to your machine.
 
+```
+# ELL-i Robot Framework
+test-suites/
+test-results/
+arduino-functions/build/
+```
 ### Run Tests
 The test data in test suites containing different cases and the test library scripts written for them in python have been targeted for its usage in ***Robot Framework Automation Testing***. For running the test cases on ***Robot Framework***, you should have it installed and configured on your local machine. For more information please visit [Robot Framework][4].
 
