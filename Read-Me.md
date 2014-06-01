@@ -11,13 +11,14 @@ Conventions about the test suites, scripts and repository structure are discusse
 
 ### Environment Setup Prerequisites:
 
-For detailed instruction of Robot Framework installation, please refer to [Installing Robot Framework][1]
+For detailed instruction of Robot Framework installation for particular operating system, please refer to [Installing Robot Framework][1]. For using Linux, please read below instructions.
 
-For using latest version (2.5 or higher) of *Robot Framework* test automation environment along with *Python*, installing latest version (2.5 or higher) of *Python* is necessary.
+- For using latest version (2.5 or higher) of *Robot Framework* test automation environment along with *Python*, installing latest version (2.5 or higher) of *Python* is necessary. Latest version I am using is Python-2.7.6.
 
-Python package robot framework needs be installed. Python package docutils is also necessary. These can be installed like so:
+- Robot framework (version 2.7 or higher) needs to be installed. Package *docutils* is also necessary. Please check latest version of docutils, I am using version 0.11 from [docutils download][2] from These can be installed like:
+
 ```
-sudo pip install robotframework
+sudo pip install robotframework==2.8.4
 sudo pip install docutils
 ```
 ### Folder Structure
@@ -85,3 +86,4 @@ For each test suite, a seperate folder with the name of test suite is made in /t
 
 
 [1]: https://code.google.com/p/robotframework/wiki/Installation#Preconditions
+[2]: https://pypi.python.org/pypi/docutils
