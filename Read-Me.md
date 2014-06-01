@@ -1,4 +1,4 @@
-# Robot Framework Environment Setup
+# Robot Framework Setup
 Conventions about the test suites, scripts and repository structure are discussed in the following sections.
 
 * Environment Setup Prerequisites
