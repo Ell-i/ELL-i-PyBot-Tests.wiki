@@ -10,11 +10,11 @@ Conventions about the test suites, scripts and repository structure are discusse
 
 ### Environment Setup Prerequisites:
 
-For detailed instruction of Robot Framework installation for particular operating system, please refer to [Installing Robot Framework][1]. For using Linux, please read below instructions.
+For detailed instruction of ***Robot Framework*** installation for particular operating system, please refer to [Installing Robot Framework][1]. For using Linux, please read below instructions.
 
-- For using latest version (2.5 or higher) of *Robot Framework* test automation environment along with *Python*, installing latest version (2.5 or higher) of *Python* is necessary. Latest version I am using is Python-2.7.6.
+- For using latest version (2.5 or higher) of ***Robot Framework*** test automation environment along with ***Python***, installing latest version (2.5 or higher) of ***Python*** is necessary. Latest version I am using is ***Python-2.7.6***.
 
-- Robot framework (version 2.7 or higher) needs to be installed. Package *docutils* is also necessary from python documentation utilities for python to read test suites written in *.rest* format. Please check latest version of docutils, I am using version 0.11 from [docutils download][2]. These can be installed:
+- ***Robot Framework*** (version 2.7 or higher) needs to be installed. Package ***docutils*** is also necessary from *python documentation utilities for python* to read test suites written in ***.rest*** format. Please check latest version of ***docutils***, I am using version 0.11 from [docutils download][2]. These can be installed:
 
 ```
 sudo pip install robotframework==2.8.4
@@ -35,14 +35,14 @@ Where the /test-suites folder contains sub-folder for its own repository such as
 * /ELL-i-PyBot-Tests.wiki
 
 **Note**
-For using *.rest* file format, please install *docutils* package in your Linux Environment as mentioned earlier.
+For using ***.rest*** file format, please install ***docutils*** package in your Linux Environment as mentioned earlier.
 
 ### Test Library Scripts
 The test scripts for the test suites are written using python programming language ***.py*** extension.
 
 ### Test Data Suites
 
-Each file in the wiki Pages (except for ***Home*** and ***Read Me*** pages) corresponds to the test suites for **Arduino** reference libraries and **Ell-i Runtime**, each containing several test cases. The test data follows one of the robot framework test data syntax, such as re-structured text format ***.rest*** extension for creating ***Setting***, ***Variable***, ***Test Case*** and ***Keyword*** tables.
+Each file in the wiki Pages (except for ***Home*** and ***Read Me*** pages) corresponds to the test suites for **Arduino** reference libraries and **Ell-i Runtime**, each containing several test cases. The test data follows one of the ***Robot Framework*** test data syntax, such as re-structured text format ***.rest*** extension for creating ***Setting***, ***Variable***, ***Test Case*** and ***Keyword*** tables.
 
 ### Git Cloning
 
@@ -60,20 +60,21 @@ mkdir test-suites
 cd test-suites
 git clone git@github.com:Ell-i/ELL-i-PyBot-Tests.wiki.git
 ```
-Note the *.wiki.* part in clone URL for wiki pages.
+Note the ***.wiki.*** part in clone URL for wiki pages.
 
 ### Run Tests
-The test data in test suites containing different cases and the test scripts written for them in python have been targeted for its usage in Robot Framework Automation Testing. For running the test cases on Robot Framework (RF), you should have RF installed and configured on your local machine. For more information regarding the RF, please visit [Robot Framework](http://www.robotframework.org/)
+The test data in test suites containing different cases and the test library scripts written for them in python have been targeted for its usage in ***Robot Framework Automation Testing***. For running the test cases on ***Robot Framework***, you should have it installed and configured on your local machine. For more information please visit [Robot Framework][4].
 
-If you have robot framework installed on your machine, you should change directory to /absolute path to/ELL-i-PyBot-Tests/run-tests/ and running test cases is as simple as running the scripts on linux terminal window:
+If you have ***Robot Framework*** installed on your machine, you should change directory to ***/absolute path to/ELL-i-PyBot-Tests/run-tests/*** and running test cases is as simple as running python scripts in Linux Command Line Interface e.g. Terminal:
 
+```
 ./Test_Name (e.g. ./TimeMillis)
+```
+***Note:*** Please change the variable ***TESTPATH*** in every script file in folder ***/run-tests*** to change to your own absolute test path folder. Unfortunately, this has been hard coded until we find way to make it path independent.
 
-Note: Please change the variable 'TESTPATH' in every script file in folder /run-tests to change to your own absolute test path folder.
-
-For each test suite, a seperate folder with the name of test suite is made in /test-results/ which contains the test result files e.g. log.html, output.xml, report.html.
-
+For each test suite, executing a test suite as described above makes a separate folder with the name of test suite in local folder ***/test-results/*** which contains the test result files e.g. log.html, output.xml, report.html.
 
 [1]: https://code.google.com/p/robotframework/wiki/Installation#Preconditions
 [2]: https://pypi.python.org/pypi/docutils
 [3]: https://help.github.com/articles/generating-ssh-keys
+[4]: http://www.robotframework.org/
