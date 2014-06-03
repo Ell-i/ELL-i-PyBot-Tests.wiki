@@ -3,7 +3,7 @@ Conventions about the test suites, scripts and repository structure are discusse
 
 * Environment Setup Prerequisites
 * Repository Folder Structure
-* Test Library Scripts
+* Test Library Scripts and Emulator Shared Library
 * Test Data Suites
 * Git Cloning
 * Run Tests
@@ -102,6 +102,7 @@ sudo /opt/pym32/bin/python setup.py install
 cd /absolute/path/to/docutils
 sudo /opt/pym32/bin/python setup.py install
 ```
+Using the 32-bit ***Python*** for installing the above packages, the binaries will be installed to the ***/opt/pym32/bin***. So, when you use the ***/opt/pym32/bin/python*** in ***Robot Framework*** test library scripts and running ***Pybot*** test scripts, you wouldn't have problems loading the 32-bit shared dynamic ***Emulator*** library from ***Python*** *ctypes* module.
 
 ### Repository Folder Structure
 The git repository for tests itself contains the following folders:
@@ -118,8 +119,12 @@ Where the /test-suites folder contains sub-folder for its own repository such as
 **Note**
 For using ***.rest*** file format, please install ***docutils*** package in your Linux Environment as mentioned earlier.
 
-### Test Library Scripts
-The test scripts for the test suites are written using python programming language ***.py*** extension.
+### Test Library Scripts and Emulator Shared Library
+The test scripts for the test suites are written using python programming language ***.py*** extension. For using the 32-bit ***Python*** for the tests library to load 32-bit ***Emulator*** shared dynamic library using ***Python*** *ctypes* module and also to run the test suites from tests scripts using the ***Pybot***, please add the path to 32-bit ***Python*** in the beginning of the these scripts as:
+
+```
+#!/opt/pym32/bin/python
+```
 
 ### Test Data Suites
 Each file in the wiki Pages (except for ***Home*** and ***Read Me*** pages) corresponds to the test suites for **Arduino** reference libraries and **Ell-i Runtime**, each containing several test cases. The test data follows one of the ***Robot Framework*** test data syntax, such as re-structured text format ***.rest*** extension for creating ***Setting***, ***Variable***, ***Test Case*** and ***Keyword*** tables.
