@@ -159,9 +159,9 @@ arduino-functions/build/
 - Git push configuration -> [Push.default matching or simple][8]
 
 ### Run Tests
-The test data in test suites containing different cases and the test library scripts written for them in python have been targeted for its usage in ***Robot Framework Automation Testing***. For running the test cases on ***Robot Framework***, you should have it installed and configured on your local machine. For more information please visit [Robot Framework][4].
+The test data in test suites containing different cases and the test library scripts written for them in python have been targeted for its usage in ***Robot Framework Automation Testing***. For running the test cases on ***Robot Framework***, you should have it installed and configured on your local machine. For more information about ***Robot Framework*** please visit [Robot Framework][4].
 
-If you have ***Robot Framework*** installed on your machine, you should change directory to ***/absolute path to/ELL-i-PyBot-Tests/run-tests/*** and running test cases is as simple as running python scripts in Linux Command Line Interface e.g. Terminal:
+If you have ***Robot Framework*** installed on your machine, you should change directory to ***/absolute path to/ELL-i-PyBot-Tests/run-tests/*** and running test cases is as simple as running python scripts in Linux Command Line Interface e.g. Terminal/bash login session:
 
 ```
 ./Test_Name (e.g. ./TimeMillis)
