@@ -64,6 +64,12 @@ test-suites/
 test-results/
 arduino-functions/build/
 ```
+**Useful links**
+- Rebasing -> [Git best practices][5]
+- Pull requests -> [Using pull requests][6]
+- Git configuration -> [First time git setup][7]
+- Git push configuration -> [Push.default matching or simple][8]
+
 ### Run Tests
 The test data in test suites containing different cases and the test library scripts written for them in python have been targeted for its usage in ***Robot Framework Automation Testing***. For running the test cases on ***Robot Framework***, you should have it installed and configured on your local machine. For more information please visit [Robot Framework][4].
 
@@ -80,3 +86,7 @@ For each test suite, executing a test suite as described above makes a separate 
 [2]: https://pypi.python.org/pypi/docutils
 [3]: https://help.github.com/articles/generating-ssh-keys
 [4]: http://www.robotframework.org/
+[5]: http://www.freelists.org/post/ell-i-developers/Git-best-practises-2-Rebasing-your-changes-on-the-elli-master
+[6]: https://help.github.com/articles/using-pull-requests
+[7]: http://git-scm.com/book/en/Getting-Started-First-Time-Git-Setup
+[8]: http://stackoverflow.com/questions/13148066/warning-push-default-is-unset-its-implicit-value-is-changing-in-git-2-0
