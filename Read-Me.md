@@ -8,8 +8,7 @@ Conventions about the test suites, scripts and repository structure are discusse
 * Git Cloning
 * Run Tests
 
-### Environment Setup Prerequisites:
-
+### Environment Setup Prerequisites
 For detailed instruction of ***Robot Framework*** installation for particular operating system, please refer to [Installing Robot Framework][1]. For using Linux, please read below instructions.
 
 - For using latest version (2.5 or higher) of ***Robot Framework*** test automation environment along with ***Python***, installing latest version (2.5 or higher) of ***Python*** is necessary. Latest version I am using is ***Python-2.7.6***.
@@ -22,7 +21,6 @@ cd /path/to/docutils
 python setup.py install
 ```
 ### Repository Folder Structure
-
 The git repository for tests itself contains the following folders:
 
 * /run-tests
@@ -41,11 +39,9 @@ For using ***.rest*** file format, please install ***docutils*** package in your
 The test scripts for the test suites are written using python programming language ***.py*** extension.
 
 ### Test Data Suites
-
 Each file in the wiki Pages (except for ***Home*** and ***Read Me*** pages) corresponds to the test suites for **Arduino** reference libraries and **Ell-i Runtime**, each containing several test cases. The test data follows one of the ***Robot Framework*** test data syntax, such as re-structured text format ***.rest*** extension for creating ***Setting***, ***Variable***, ***Test Case*** and ***Keyword*** tables.
 
 ### Git Cloning
-
 Note that for the above git clone, you should have git account and also ***SSH*** configured for your git in your local machine. For configuring the git URL over ***ssh***, please refer to [SSH configuration][3]. This section describes cloning the above repository structure into your local machine:
 
 The whole of ELL-i-PyBot-Tests as of now needs be git cloned to a certain folder structure:
