@@ -39,6 +39,8 @@ sudo apt-get install build-essential gcc-multilib gcc-4.8-multilib
 g++-multilib g++-4.8-multilib ia32-libs ia32-libs-multiarch 
 libc6-dev libgmp-dev libmpfr-dev libmpc-dev 
 ```
+
+***32-bit Python Installation***
 The source code for 32-bit ***Python*** can be found from [32-bit Python Source Code][9]. For building and installing 32-bit ***Python*** from source code, you may need following packages:
 
 - zlib1g-dev 
@@ -88,7 +90,7 @@ export PATH="/opt/pym32/bin:${PATH}"
 
 ***Note*** that the path is added to the beginning of the ***PATH*** environment variable. This is done intentionally, so that, the bash/shell could look for ***python*** in /opt/pym32/bin/python first instead of the default 64-bit /usr/bin/python. This way, it runs your chosen 32-bit ***Python*** when you type *python*, but when some program on your system tries to run a script with /usr/bin/python it runs the standard 64-bit ***Python***.
 
-But, adding it to the ***PATH*** environment variable is unnecessary at all! You may still use the 32-bit ***Python*** explicitly as you already know the path to it such as ***/opt/pym32/bin/python***. So, I would recommend not to mess your ***PATH***, especially trying to override the 32-bit ***Python*** over 64-bit ***Python***. Otherwise, the consequences would be disastrous! I messed up Ubuntu 12.04 LTS by removing symbolic link to default 64-bit ***Python*** and making symbolic link to 32-bit ***Python*** at ***/usr/bin/python***. The reason is that, some of your system level scripts and software packages might be dependent on default 64-bit ***Python***. In general, monkeying with /usr/bin can break your package manager's ability to manage packages. 
+But, adding it to the ***PATH*** environment variable is unnecessary at all! You may still use the 32-bit ***Python*** explicitly as you already know the path to it such as ***/opt/pym32/bin/python***. So, I would recommend not to mess your ***PATH***, especially trying to override the 32-bit ***Python*** over 64-bit ***Python***. Otherwise, the consequences would be disastrous! I messed up Ubuntu 12.04 LTS by removing symbolic link to default 64-bit ***Python*** and making symbolic link to 32-bit ***Python*** at ***/usr/bin/python***. The reason is that, some of your system level scripts and software packages might be dependent on default 64-bit ***Python***. In general, monkeying with ***/usr/bin*** can break your package manager's ability to manage packages. The cost was to back-up all my working directory and re-install Ubuntu and setup the whole Runtime and Ell-i-Pybot-Tests environment from scratch.
 
 
 
