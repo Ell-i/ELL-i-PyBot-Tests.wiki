@@ -77,6 +77,21 @@ sudo make install
 Ignore if come modules still didn't built, refer to this [article][10].
 
 Be carefull in make step ... complete installing necessary packages first and then again configure and make the ***Python*** from source code. You might need dev packages for these. Atlast, sudo make install.
+
+After successful installation, you may find the path to this 32-bit ***Python*** at ***/opt/pym32/bin/python***. You may add this to the ***PATH*** environment variable, but it may not be needed at all. But, if you still want to add it, you may do.
+
+You may add this path to the ***PATH*** environment variable persistently by adding the following line to ~/.bashrc files and save it.
+
+```
+export PATH="/opt/pym32/bin:${PATH}"
+```
+
+***Note*** that the path is added to the beginning of the ***PATH*** environment variable. This is done intentionally, so that, the bash/shell could look for ***python*** in /opt/pym32/bin/python first instead of the default 64-bit /usr/bin/python. This way, it runs your chosen 32-bit ***Python*** when you type *python*, but when some program on your system tries to run a script with /usr/bin/python it runs the standard 64-bit ***Python***.
+
+But, adding it to the ***PATH*** environment variable is unnecessary at all! You may still use the 32-bit ***Python*** explicitly as you already know the path to it such as ***/opt/pym32/bin/python***. So, I would recommend not to mess your ***PATH***, especially trying to override the 32-bit ***Python*** over 64-bit ***Python***. Otherwise, the consequences would be disastrous! I messed up Ubuntu 12.04 LTS by removing symbolic link to default 64-bit ***Python*** and making symbolic link to 32-bit ***Python*** at ***/usr/bin/python***. The reason is that, some of your system level scripts and software packages might be dependent on default 64-bit ***Python***. In general, monkeying with /usr/bin can break your package manager's ability to manage packages. 
+
+
+
 ```
 sudo pip install robotframework==2.8.4
 cd /path/to/docutils
