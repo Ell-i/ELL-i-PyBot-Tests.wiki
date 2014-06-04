@@ -1,4 +1,4 @@
-`<http://arduino.cc/en/Reference/DigitalRead>'_
+Arduino `digitalRead http://arduino.cc/en/Reference/DigitalRead'__
 
 ================ ============================== =============
     Setting          Value							Value
