@@ -1,3 +1,5 @@
+Arduino Time Delay `<http://arduino.cc/en/Reference/Delay>`_
+
 ================ ============================
     Setting          Value
 ================ ============================
