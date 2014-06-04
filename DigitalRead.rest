@@ -1,3 +1,5 @@
+Arduino [digitalRead](http://arduino.cc/en/Reference/DigitalRead).
+
 ================ ============================== =============
     Setting          Value							Value
 ================ ============================== =============
