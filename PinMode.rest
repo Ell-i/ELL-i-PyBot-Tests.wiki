@@ -1,4 +1,4 @@
-Arduino Pin Mode `<http://arduino.cc/en/Reference/PinMode>`
+Arduino Pin Mode `<http://arduino.cc/en/Reference/PinMode>`_
 
 ============== ==========================
    Setting        Value
