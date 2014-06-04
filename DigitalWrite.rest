@@ -1,3 +1,4 @@
+Arduino Digital Write `<http://arduino.cc/en/Reference/DigitalWrite>`_
 ================ ================================ ==================
     Setting          Value                              Value
 ================ ================================ ==================
