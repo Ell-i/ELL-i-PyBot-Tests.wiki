@@ -1,3 +1,5 @@
+Arduino Serial Peripheral Interface `<http://arduino.cc/en/Reference/SPI>`_
+
 ================ ==============================
     Setting          Value
 ================ ==============================
