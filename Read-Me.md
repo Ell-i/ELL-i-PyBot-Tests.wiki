@@ -57,7 +57,7 @@ BASECFLAGS=-m32 LDFLAGS=-m32 CFLAGS=-m32 ./configure --prefix=/opt/pym32
 make
 sudo make install
 ``` 
-Ignore if come modules still didn't built, refer to this [article][10].
+Ignore if some modules still didn't built, refer to this [article][10].
 
 Be carefull in make step ... complete installing necessary packages first and then again configure and make the ***Python*** from source code. You might need dev packages for these. Atlast, sudo make install.
 
