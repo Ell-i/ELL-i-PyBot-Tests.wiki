@@ -18,27 +18,7 @@ For detailed instruction of ***Robot Framework*** installation for particular op
 
 For using 64-bit Linux, please read the below instructions to customize, build and install the 32-bit versions of above packages such as ***Python***, ***docutils*** and ***Robot Framework***.
 
-To customize, build and install 32-bit packages, you may need the following Linux packages:
-
-- build-essential
-- gcc-multilib
-- gcc-4.8-multilib
-- g++-multilib
-- g++-4.8-multilib
-- ia32-libs 
-- ia32-libs-multiarch
-- libc6-dev
-- libgmp-dev
-- libmpfr-dev
-- libmpc-dev 
-
-These can be installed either using GUI ***Synaptic Package Manager*** or ***Command Line Interface (CLI)***. The ***CLI*** uses ***apt-get install*** under ***Linux***. The ***apt-get install*** can be used in terminal/bash login session as: ***sudo apt-get install package-name***.
-
-```
-sudo apt-get install build-essential gcc-multilib gcc-4.8-multilib 
-g++-multilib g++-4.8-multilib ia32-libs ia32-libs-multiarch 
-libc6-dev libgmp-dev libmpfr-dev libmpc-dev 
-```
+To customize, build and install 32-bit packages, you may need [32-bit Linux Dependencies][12].
 
 ***32-bit Python Installation***
 
@@ -183,3 +163,4 @@ For each test suite, executing a test suite as described above makes a separate 
 [9]: https://www.python.org/download/
 [10]: http://blog.devork.be/2009/02/compiling-32-bit-python-on-amd64.html
 [11]: https://pypi.python.org/pypi/robotframework
+[12]: https://github.com/Ell-i/Wiki/wiki/32-bit-dependencies-in-64-bit-Linux-environment
