@@ -112,7 +112,7 @@ The test scripts for the test suites are written using python programming langua
 Each file in the wiki Pages (except for ***Home*** and ***Read Me*** pages) corresponds to the test suites for **Arduino** reference libraries and **Ell-i Runtime**, each containing several test cases. The test data follows one of the ***Robot Framework*** test data syntax, such as re-structured text format ***.rest*** extension for creating ***Setting***, ***Variable***, ***Test Case*** and ***Keyword*** tables.
 
 ### Git Cloning
-Note that for the above git clone, you should have git account and also ***SSH*** configured for your git in your local machine. For configuring the git URL over ***ssh***, please refer to [SSH configuration][3]. This section describes cloning the above repository structure into your local machine:
+For more information on git please refer to [Git Tutorial][13]. This section describes cloning the above repository structure into your local machine:
 
 The whole of ELL-i-PyBot-Tests as of now needs be git cloned to a certain folder structure:
 
@@ -134,12 +134,6 @@ test-suites/
 test-results/
 arduino-functions/build/
 ```
-**Useful links**
-- Rebasing -> [Git best practices][5]
-- Pull requests -> [Using pull requests][6]
-- Git configuration -> [First time git setup][7]
-- Git push configuration -> [Push.default matching or simple][8]
-
 ### Run Tests
 The test data in test suites containing different cases and the test library scripts written for them in python have been targeted for its usage in ***Robot Framework Automation Testing***. For running the test cases on ***Robot Framework***, you should have it installed and configured on your local machine. For more information about ***Robot Framework*** please visit [Robot Framework][4].
 
@@ -156,11 +150,8 @@ For each test suite, executing a test suite as described above makes a separate 
 [2]: https://pypi.python.org/pypi/docutils
 [3]: https://help.github.com/articles/generating-ssh-keys
 [4]: http://www.robotframework.org/
-[5]: http://www.freelists.org/post/ell-i-developers/Git-best-practises-2-Rebasing-your-changes-on-the-elli-master
-[6]: https://help.github.com/articles/using-pull-requests
-[7]: http://git-scm.com/book/en/Getting-Started-First-Time-Git-Setup
-[8]: http://stackoverflow.com/questions/13148066/warning-push-default-is-unset-its-implicit-value-is-changing-in-git-2-0
 [9]: https://www.python.org/download/
 [10]: http://blog.devork.be/2009/02/compiling-32-bit-python-on-amd64.html
 [11]: https://pypi.python.org/pypi/robotframework
 [12]: https://github.com/Ell-i/Wiki/wiki/32-bit-dependencies-in-64-bit-Linux-environment
+[13]: https://github.com/Ell-i/Wiki/wiki/Git-Tutorial
