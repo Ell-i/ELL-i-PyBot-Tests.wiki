@@ -15,23 +15,17 @@ Variable             Value
 ${INPIN}=         ${0}
 ${OUTPIN}=        ${0}
 ${PULLUPPIN}=     ${0}       
-${INMODE}=        ${0}       
-${OUTMODE}=       ${3}       
-${PULLUPMODE}=    ${1}       
 ================= =========
 
 =========================== ================= =============== ================
          Test Case              Action            Argument       Argument
 =========================== ================= =============== ================
-Set input pin mode          Input Pin Mode    ${INPIN}        ${INMODE}
+Set input pin mode          Input Pin Mode    ${INPIN}        
 \                           Should Be Equal   ${INPIN}        ${0}
-\                           Should Be Equal   ${INMODE}       ${0}
 
-Set output pin mode         Output Pin Mode   ${OUTPIN}       ${OUTMODE}    
+Set output pin mode         Output Pin Mode   ${OUTPIN}           
 \                           Should Be Equal   ${OUTPIN}       ${0}
-\                           Should Be Equal   ${OUTMODE}      ${3}
 
-Set input pullup mode       Input Pullup Mode ${PULLUPPIN}    ${PULLUPMODE} 
+Set input pullup mode       Input Pullup Mode ${PULLUPPIN}     
 \                           Should Be Equal   ${PULLUPPIN}    ${0}
-\                           Should Be Equal   ${PULLUPMODE}   ${1}
 =========================== ================= =============== ================

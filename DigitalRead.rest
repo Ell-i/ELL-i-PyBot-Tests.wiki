@@ -13,16 +13,14 @@ Test Teardown    NONE
    Variable         Value
 ============== =============
 ${PIN}         ${0}
-${HIGH}        ${true}
-${LOW}         ${false}
 ============== =============
 
-==================== ================ =============== ================
-    Test Case           Action        Argument        Argument
-==================== ================ =============== ================
-Read high from pin   ${high}=         Read High       ${PIN}
-\                    Should Be Equal  ${high}         ${HIGH}
+==================== ============================== =============== ================
+    Test Case           Action                          Argument        Argument
+==================== ============================== =============== ================
+Read high from pin   ${high}=                       Read High       ${PIN}
+\                    Should Be Equal As Integers    ${high}         ${true}
 
-Read low from pin    ${low}=          Read Low        ${PIN}
-\                    Should Be Equal  ${low}          ${LOW}
-==================== ================ =============== ================
+Read low from pin    ${low}=                        Read Low        ${PIN}
+\                    Should Be Equal As Integers    ${low}          ${false}
+==================== ============================== =============== ================
