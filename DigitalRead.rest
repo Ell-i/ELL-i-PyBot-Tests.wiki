@@ -1,26 +1,28 @@
 Arduino Digital Read `<http://arduino.cc/en/Reference/DigitalRead>`_
 
 ================ ============================== =============
-    Setting          Value							Value
+    Setting          Value							Value               
 ================ ============================== =============
-Library          BuiltIn
-Library          ${TESTPATH}/DigitalRead.py
-Test Setup       Set Pin Mode					${PIN}
-Test Teardown    NONE
+Library          BuiltIn                        \             
+Library          ${TESTPATH}/DigitalRead.py     \             
+Test Setup       Set Pin Mode					@{args}       
+Test Teardown    NONE                           \             
 ================ ============================== =============
 
-============== =============
-   Variable         Value
-============== =============
-${PIN}         ${0}
-============== =============
+============== =================== ===================
+   Variable         Value                 Value
+============== =================== ===================
+${PORT}=       A                   \
+${PIN}=        ${0}                \
+@{args}=       ${PORT}             ${PIN}
+============== =================== ===================
 
-==================== ============================== =============== ================
-    Test Case           Action                          Argument        Argument
-==================== ============================== =============== ================
-Read high from pin   ${high}=                       Read High       ${PIN}
-\                    Should Be Equal As Integers    ${high}         ${true}
-
-Read low from pin    ${low}=                        Read Low        ${PIN}
-\                    Should Be Equal As Integers    ${low}          ${false}
-==================== ============================== =============== ================
+==================== ================== =============== ================ ================
+    Test Case           Action              Argument        Argument         Argument
+==================== ================== =============== ================ ================
+Read high from pin   ${high}=           Read High       ${PORT}          ${PIN}
+\                    Should Be Equal    ${high}         ${1}             \
+\
+Read low from pin    ${low}=            Read Low        ${PORT}          ${PIN}
+\                    Should Be Equal    ${low}          ${0}             \ 
+==================== ================== =============== ================ ================
