@@ -12,20 +12,19 @@ Test Teardown  \
 ================= =========
 Variable             Value   
 ================= =========
-${INPIN}=         ${0}
-${OUTPIN}=        ${0}
-${PULLUPPIN}=     ${0}       
+${PORT}=          A
+${PIN}=           ${0}           
 ================= =========
 
-=========================== ================= =============== ================
-         Test Case              Action            Argument       Argument
-=========================== ================= =============== ================
-Set input pin mode          Input Pin Mode    ${INPIN}        
-\                           Should Be Equal   ${INPIN}        ${0}
-
-Set output pin mode         Output Pin Mode   ${OUTPIN}           
-\                           Should Be Equal   ${OUTPIN}       ${0}
-
-Set input pullup mode       Input Pullup Mode ${PULLUPPIN}     
-\                           Should Be Equal   ${PULLUPPIN}    ${0}
-=========================== ================= =============== ================
+=========================== ==================== ================== ===========================
+         Test Case              Action               Argument           Argument
+=========================== ==================== ================== ===========================
+Set input pin mode          [Documentation]      Logs setting of    input pin mode   
+\                           Input Pin Mode       ${PORT}            ${PIN}        
+\
+Set output pin mode         [Documentation]      Logs setting of    output pin mode    
+\                           Output Pin Mode      ${PORT}            ${PIN}           
+\
+Set input pullup mode       [Documentation]      Logs setting of    input pin pullup mode               
+\                           Input Pullup Mode    ${PORT}            ${PIN}     
+=========================== ==================== ================== ===========================
