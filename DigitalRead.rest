@@ -1,16 +1,16 @@
 Arduino Digital Read `<http://arduino.cc/en/Reference/DigitalRead>`_
 
 ================ ============================== =================== 
-    Setting            Value							Value               
+Setting          Value							Value               
 ================ ============================== =================== 
 Library          BuiltIn                        \                   
-Library          ${TESTPATH}/DigitalRead.py     \                   
+Library          DigitalRead.py                 \                   
 Test Setup       Set Pin Mode                   @{args}             
 Test Teardown    NONE                           \                   
 ================ ============================== =================== 
 
 ============== =================== ===================
-   Variable         Value                 Value
+Variable       Value               Value
 ============== =================== ===================
 ${PORT}=       A                   \
 ${PIN}=        ${0}                \
@@ -18,7 +18,7 @@ ${PIN}=        ${0}                \
 ============== =================== ===================
 
 ==================== ================== ================== ========================= ================
-    Test Case           Action              Argument           Argument                 Argument
+Test Case            Action             Argument           Argument                  Argument
 ==================== ================== ================== ========================= ================
 Read high from pin   [Documentation]    Test Setup:        Test Case: Logs       
                                         Set the pin mode   state of pin as 'HIGH'.

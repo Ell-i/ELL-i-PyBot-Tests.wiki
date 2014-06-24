@@ -1,16 +1,16 @@
 Arduino Digital Write `<http://arduino.cc/en/Reference/DigitalWrite>`_
 
 ================ ================================ ==================
-    Setting          Value                              Value
+Setting          Value                            Value
 ================ ================================ ==================
-Library          BuiltIn
-Library          ${TESTPATH}/DigitalWrite.py
+Library          BuiltIn                          \
+Library          DigitalWrite.py                  \
 Test Setup       Set Pin Mode					  @{args}      
-Test Teardown    NONE       
+Test Teardown    NONE                             \
 ================ ================================ ==================
 
 ============== ============= =============
-   Variable         Value        Value
+Variable       Value         Value
 ============== ============= =============
 ${PORT}=       A             \
 ${PIN}=        ${0}          \
@@ -18,7 +18,7 @@ ${PIN}=        ${0}          \
 ============== ============= =============
 
 ==================== ================== ================== ==========================
-    Test Case           Action             Argument           Argument         
+Test Case            Action             Argument           Argument         
 ==================== ================== ================== ==========================
 Write high to pin    [Documentation]    Test Setup:        Test Case: Change state        
                                         Set the pin mode   of pin to 'HIGH'.

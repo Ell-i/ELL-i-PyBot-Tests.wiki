@@ -1,23 +1,23 @@
 Arduino Pin Mode `<http://arduino.cc/en/Reference/PinMode>`_
 
 ============== ==========================
-   Setting        Value
+Setting        Value
 ============== ==========================
 Library        BuiltIn
-Library        ${TESTPATH}/PinMode.py
+Library        PinMode.py
 Test Setup     \ 
 Test Teardown  \
 ============== ==========================
 
 ================= =========
-Variable             Value   
+Variable          Value   
 ================= =========
 ${PORT}=          A
 ${PIN}=           ${0}           
 ================= =========
 
 =========================== ==================== ================== ===========================
-         Test Case              Action               Argument           Argument
+Test Case                   Action               Argument           Argument
 =========================== ==================== ================== ===========================
 Set input pin mode          [Documentation]      Logs setting of    input pin mode   
 \                           Input Pin Mode       ${PORT}            ${PIN}        
