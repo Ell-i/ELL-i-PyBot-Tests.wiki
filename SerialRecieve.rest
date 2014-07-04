@@ -4,7 +4,7 @@ Arduino Serial Communication `<http://arduino.cc/en/Reference/Serial>`_
     Setting          		Value                  			Value
 ================ ============================== ==============================
 Library          BuiltIn
-Library          ${TESTPATH}/SerialRecieve.py
+Library          SerialRecieve.py
 Test Setup       Begin Serial 					${BAUD_RATE}
 Test Teardown    End Serial         
 ================ ============================== ==============================
@@ -12,12 +12,12 @@ Test Teardown    End Serial
 ================= ============= ============= =============
    Variable           Value         Value         Value
 ================= ============= ============= =============
-${BAUD_RATE}      ${9600}
-${TIMEOUT}        ${3000}
-@{BUFFER}         @{EMPTY}
-${BUFFER_LENGTH}  ${5}
-${TERMINATOR}     E
-${STRING}         Asif
+${BAUD_RATE}=     ${9600}
+${TIMEOUT}=       ${3000}
+@{BUFFER}=        @{EMPTY}
+${BUFFER_LENGTH}= ${5}
+${TERMINATOR}=    E
+${STRING}=        Asif
 ================= ============= ============= =============
 
 ====================================================== =================== =================== ================== ==================

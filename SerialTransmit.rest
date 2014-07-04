@@ -4,7 +4,7 @@ Arduino Serial Communication `<http://arduino.cc/en/Reference/Serial>`_
     Setting          		Value							Value
 ================ ============================== ==============================
 Library          BuiltIn
-Library          ${TESTPATH}/SerialTransmit.py
+Library          SerialTransmit.py
 Test Setup       Begin Serial 					${BAUD_RATE}
 Test Teardown    End Serial         
 ================ ============================== ==============================
