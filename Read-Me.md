@@ -122,7 +122,14 @@ If you have ***Robot Framework*** installed on your machine, you should change d
 ```
 ./Test_Name (e.g. ./TimeMillis)
 ```
-***Note:*** Please change the variable ***TESTPATH*** in every script file in folder ***/run-tests*** to change to your own absolute test path folder. Unfortunately, this has been hard coded until we find way to make it path independent.
+***Note:*** 
+Please add the ***../Runtime/stm32/build*** path to the ***dllPath*** variable in the ***Utilities.py*** present in the test-scripts folder. Also, add the path to test-scripts folder to the ***PYTHONPATH*** variable in ***~/.bashrc*** file.
+
+```
+export PYTHONPATH=/path/to/test-scripts/
+```
+
+Please change the variable ***TESTPATH*** in every script file in folder ***/run-tests*** to change to your own absolute test path folder. Unfortunately, this has been hard coded until we find way to make it path independent.
 
 For each test suite, executing a test suite as described above makes a separate folder with the name of test suite in local folder ***/test-results/*** which contains the test result files e.g. log.html, output.xml, report.html.
 
