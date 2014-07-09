@@ -72,7 +72,6 @@ The git repository for tests itself contains the following folders:
 * /run-tests
 * /test-scripts
 * /test-suites
-* /arduino-functions
 
 Where the /test-suites folder contains sub-folder for its own repository such as:
 
