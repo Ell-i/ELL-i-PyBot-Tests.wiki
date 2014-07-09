@@ -14,6 +14,8 @@ Conventions about the test suites, scripts and repository structure are discusse
 
 - ***Robot Framework*** (version 2.7 or higher) needs to be installed. Package ***docutils*** is also necessary from *python documentation utilities for python* to read test suites written in ***.rest*** format. Please check latest version of ***docutils***, I am using version 0.11 from [docutils download][2].
 
+- ***Ell-i/Runtime*** needs to be pull/fetched from git repository and then make with GCC toolchain. The successful build will create binaries for the Runtime & emulator. The build also contains the emulator shared library which can be loaded in the test scripts for testing purposes. The Ell-i/Runtime can be pulled/fetched from [asifsardar26 Runtime][14].
+
 For detailed instruction of ***Robot Framework*** installation for particular operating system, please refer to [Installing Robot Framework][1]. If you are already using the 32-bit Linux, the default installation for ***Python***, ***docutils*** and ***Robot Framework*** using the above link may suffice the requirements for running a 32-bit shared dynamic library for ***emulator*** written in C/C++.
 
 For using 64-bit Linux, please read the below instructions to customize, build and install the 32-bit versions of above packages such as ***Python***, ***docutils*** and ***Robot Framework***.
@@ -133,3 +135,4 @@ For each test suite, executing a test suite as described above makes a separate 
 [11]: https://pypi.python.org/pypi/robotframework
 [12]: https://github.com/Ell-i/Wiki/wiki/32-bit-dependencies-in-64-bit-Linux-environment
 [13]: https://github.com/Ell-i/Wiki/wiki/Git-Tutorial
+[14]: https://github.com/asifsardar26/Runtime/tree/feature-runtime-temp
