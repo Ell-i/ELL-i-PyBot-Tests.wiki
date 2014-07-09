@@ -111,7 +111,6 @@ Note the ***.wiki.*** part in clone URL for wiki pages. Also, the folders, such 
 # ELL-i Robot Framework
 test-suites/
 test-results/
-arduino-functions/build/
 ```
 ### Run Tests
 The test data in test suites containing different cases and the test library scripts written for them in python have been targeted for its usage in ***Robot Framework Automation Testing***. For running the test cases on ***Robot Framework***, you should have it installed and configured on your local machine. For more information about ***Robot Framework*** please visit [Robot Framework][4].
