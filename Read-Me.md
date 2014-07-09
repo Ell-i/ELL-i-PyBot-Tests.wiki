@@ -128,9 +128,6 @@ Please add the ***../Runtime/stm32/build*** path to the ***dllPath*** variable i
 ```
 export PYTHONPATH=/path/to/test-scripts/
 ```
-
-Please change the variable ***TESTPATH*** in every script file in folder ***/run-tests*** to change to your own absolute test path folder. Unfortunately, this has been hard coded until we find way to make it path independent.
-
 For each test suite, executing a test suite as described above makes a separate folder with the name of test suite in local folder ***/test-results/*** which contains the test result files e.g. log.html, output.xml, report.html.
 
 [1]: https://code.google.com/p/robotframework/wiki/Installation#Preconditions
