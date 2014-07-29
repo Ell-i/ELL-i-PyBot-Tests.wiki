@@ -1,0 +1,11 @@
+# STM32F4DISCOVERY eLua Setup
+The following sections describe the elua build environment setup on Linux (Ubuntu 14.04 LTS) for stm32f4discovery board.
+
+### Building eLua in Linux
+You need a few packages installed to build eLua:
+
+* Toolchain
+  Please refer to [Runtime Setup and Toolchain][1]. For more general information about eLua toolchains, please refer to [ eLua Toolchain Instructions][2].
+
+[1]: https://github.com/Ell-i/Runtime/wiki/Compiling-and-development-environment-setup
+[2]: http://www.eluaproject.net/doc/master/en_toolchains.html
