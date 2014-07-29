@@ -37,9 +37,16 @@ If you’re building for the i386 platform, you’ll also need *nasm*.
 
 `sudo apt-get install nasm`
 
-After, build setup, please refer to [eLua Git Repository][3] for cloning the latest eLua version and build it from source code. For more general information about other MCU boards and already built binaries, please refer to [eLua Download][4]
+After installing these packages, please refer to [eLua Git Repository][3] for cloning the latest eLua version to build elau binary from source code. For more general information about other MCU boards and already built binaries, please refer to [eLua Download][4]
+
+You may clone elua using [git][5]:
+
+`git clone git@github.com:elua/elua.git`
+
+
 
 [1]: https://github.com/Ell-i/Runtime/wiki/Compiling-and-development-environment-setup
 [2]: http://www.eluaproject.net/doc/master/en_toolchains.html
 [3]: https://github.com/elua/elua
 [4]: http://www.eluaproject.net/get-started/downloads
+[5]: https://github.com/Ell-i/Wiki/wiki/Git-Tutorial
