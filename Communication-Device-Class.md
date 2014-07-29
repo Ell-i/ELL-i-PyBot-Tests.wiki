@@ -7,7 +7,7 @@ The Communication Device Class (CDC) supports a wide range of devices that can p
 
 Detailed description about CDC is provided by USB Implementers Forum (USB-IF).
 
-CDC Class Features and Limitations
+### CDC Class Features and Limitations
 
 A communications device has three basic tasks:
 
