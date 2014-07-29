@@ -14,7 +14,7 @@ Conventions about the test suites, scripts and repository structure are discusse
 
 - ***Robot Framework*** (version 2.7 or higher) needs to be installed. Package ***docutils*** is also necessary from *python documentation utilities for python* to read test suites written in ***.rest*** format. Please check latest version of ***docutils***, I am using version 0.11 from [docutils download][2].
 
-- ***Ell-i/Runtime*** needs to be pull/fetched from git repository and then make with GCC toolchain. The successful build will create binaries for the Runtime & emulator. The build also contains the emulator shared library which can be loaded in the test scripts for testing purposes. The Ell-i/Runtime can be pulled/fetched from [asifsardar26 Runtime][14].
+- ***Ell-i/Runtime*** needs to be pull/fetched from git repository and then make with GCC toolchain. The successful build will create binaries for the Runtime & emulator. The build also contains the emulator shared library *libemulator.so* which can be loaded in the test scripts for testing purposes. The Ell-i/Runtime can be pulled/fetched from [asifsardar26 Runtime][14].
 
 For detailed instruction of ***Robot Framework*** installation for particular operating system, please refer to [Installing Robot Framework][1]. If you are already using the 32-bit Linux, the default installation for ***Python***, ***docutils*** and ***Robot Framework*** using the above link may suffice the requirements for running a 32-bit shared dynamic library for ***emulator*** written in C/C++.
 
@@ -83,7 +83,7 @@ Where the /test-suites folder contains sub-folder for its own repository such as
 For using ***.rest*** file format, please install ***docutils*** package in your Linux Environment as mentioned earlier.
 
 ### Test Library Scripts and Emulator Shared Library
-The test scripts for the test suites are written using python programming language ***.py*** extension. For using the 32-bit ***Python*** for the tests library to load 32-bit ***Emulator*** shared dynamic library using ***Python*** *ctypes* module and also to run the test suites from tests scripts using the ***Pybot***, please add the path to 32-bit ***Python*** in the beginning of the these scripts as:
+Please save a copy of *libemulator.so* to the root directory of robot framework folder structure. The test scripts for the test suites are written using python programming language ***.py*** extension. For using the 32-bit ***Python*** for the tests library to load 32-bit ***Emulator*** shared dynamic library using ***Python*** *ctypes* module and also to run the test suites from tests scripts using the ***Pybot***, please add the path to 32-bit ***Python*** in the beginning of the these scripts as:
 
 ```
 #!/opt/pym32/bin/python
