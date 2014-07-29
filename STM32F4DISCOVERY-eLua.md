@@ -57,7 +57,7 @@ The source code from [eLua][3] already contains the configurator file ***stm32f4
 
 **modules:** List of Lua modules that will be part of the build
 
-We need to change the ***rpc*** section in components from uart=0 to "cdc" in file stm32f4discovery.lua e.g. rpc = { uart = "cdc", speed = 115200 }. The serial connection from desktop to stm32f4discovey board's UART is connected through a micro-usb cable. For knowledge about ***cdc***, please refer to [Communication Device Class][7]
+We need to change the ***rpc*** section in components from uart=0 to "cdc" in file stm32f4discovery.lua e.g. rpc = { uart = "cdc", speed = 115200 }. The serial connection from desktop to stm32f4discovey board's UART is connected through a micro-usb cable. For knowledge about ***cdc***, please refer to [Communication Device Class][7]. We will be needing the *remote procedure call* for client/server communication between host (Linux) and MCU (stm32f4discovery).
 
 
 
