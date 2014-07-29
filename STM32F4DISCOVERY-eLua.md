@@ -8,19 +8,19 @@ You need a few packages installed to build eLua:
 
 Please refer to [Runtime Setup and Toolchain][1]. For more general information about eLua toolchains, please refer to [eLua Toolchain Instructions][2].
 
-* Lua
+* **Lua**
 
 Lua should be installed in your environment.
 
 `sudo apt-get install lua5.1`
 
-* Luarocks
+* **Luarocks**
 
- A simple package manager for Lua.
+A simple package manager for Lua.
 
 `sudo apt-get install luarocks`
 
-* luafilesystem, lpack, md5
+* **luafilesystem, lpack, md5**
 
 Lua modules needed by the elua builder.
 
@@ -30,9 +30,9 @@ sudo luarocks install lpack
 sudo luarocks install md5
 ```
 
-* nasm
+* **nasm**
 
-if you’re building for the i386 platform, you’ll also need *nasm*.
+If you’re building for the i386 platform, you’ll also need *nasm*.
 
 `sudo apt-get install nasm`
 
