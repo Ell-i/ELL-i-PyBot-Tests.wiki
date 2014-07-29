@@ -29,3 +29,7 @@ You should now be able to program the board using:
 
 `sudo dfu-util -d 0483:df11 -c 1 -i 0 -a 0 -s 0x08000000 -D elua_lua_stm32f4discovery.bin`
 
+For more information regarding the dfu-util arguments please refer to [dfu-util manual][1].
+
+
+[1]: http://dfu-util.gnumonks.org/dfu-util.1.html
