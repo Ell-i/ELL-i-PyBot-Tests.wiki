@@ -71,16 +71,27 @@ The source code from [eLua][3] already contains the configurator file ***stm32f4
 
 We need to change the ***rpc*** section in components from uart=0 to "cdc" in file stm32f4discovery.lua e.g. rpc = { uart = "cdc", speed = 115200 }. The serial connection from desktop to stm32f4discovey board's UART is connected through a micro-usb cable. For knowledge about ***cdc***, please refer to [Communication Device Class][7]. We will be needing the *remote procedure call* for client/server communication between host (Linux) and MCU (stm32f4discovery).
 
+### Building eLua Binary Image File
 
+Invoke the build system *build_elua.lua* with the [right arguments][10]. For stm32f4discovery, the build system can be invoked for standard boot as:
 
+`lua build_elua.lua board=stm32f4discovery romfs=compile prog
 
+and for ***rpc*** boot as:
 
-[1]: https://github.com/Ell-i/Runtime/wiki/Compiling-and-development-environment-setup
-[2]: http://www.eluaproject.net/doc/master/en_toolchains.html
-[3]: https://github.com/elua/elua
-[4]: http://www.eluaproject.net/get-started/downloads
-[5]: https://github.com/Ell-i/Wiki/wiki/Git-Tutorial
-[6]: http://www.eluaproject.net/doc/master/en_configurator.html#manualedit
-[7]: https://github.com/Ell-i/ELL-i-PyBot-Tests/wiki/Communication-Device-Class
-[8]: http://www.eluaproject.net/doc/master/en_arch_romfs.html
-[9]: http://www.eluaproject.net/doc/master/en_using.html#cross
+`lua build_elua.lua board=stm32f4discovery romfs=compile boot=luarpc prog`
+
+The build can be cleaned as above command with -c option at the end of command line e.g.:
+
+`lua build_elua.lua board=stm32f4discovery romfs=compile boot=luarpc prog -c`
+
+[1]:  https://github.com/Ell-i/Runtime/wiki/Compiling-and-development-environment-setup
+[2]:  http://www.eluaproject.net/doc/master/en_toolchains.html
+[3]:  https://github.com/elua/elua
+[4]:  http://www.eluaproject.net/get-started/downloads
+[5]:  https://github.com/Ell-i/Wiki/wiki/Git-Tutorial
+[6]:  http://www.eluaproject.net/doc/master/en_configurator.html#manualedit
+[7]:  https://github.com/Ell-i/ELL-i-PyBot-Tests/wiki/Communication-Device-Class
+[8]:  http://www.eluaproject.net/doc/master/en_arch_romfs.html
+[9]:  http://www.eluaproject.net/doc/master/en_using.html#cross
+[10]: http://www.eluaproject.net/doc/master/en_building.html
