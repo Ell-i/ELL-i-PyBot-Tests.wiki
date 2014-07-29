@@ -87,6 +87,13 @@ The build can be cleaned as above command with -c option at the end of command l
 
 You will see stm32f4discovery .bin & .elf files in the directory. Your elua firmware is ready for device upload.
 
+### Device Firmware Upload
+
+The firmware can be uploaded to the device and programming over USB OTG DFU is possible using [dfu-util][11]. Holding BOOT0 high and BOOT1=PB2 low during reset, and keeping the USART and CAN lines quiescent, should bring up a DFU bootloader on the USB micro-AB port of stm32f4discovery board. For using dfu-util, pleases refer to [Programming via DFU][12].
+
+
+
+
 [1]:  https://github.com/Ell-i/Runtime/wiki/Compiling-and-development-environment-setup
 [2]:  http://www.eluaproject.net/doc/master/en_toolchains.html
 [3]:  https://github.com/elua/elua
@@ -97,3 +104,5 @@ You will see stm32f4discovery .bin & .elf files in the directory. Your elua firm
 [8]:  http://www.eluaproject.net/doc/master/en_arch_romfs.html
 [9]:  http://www.eluaproject.net/doc/master/en_using.html#cross
 [10]: http://www.eluaproject.net/doc/master/en_building.html
+[11]: http://dfu-util.gnumonks.org/
+[12]: https://github.com/Ell-i/ELL-i-PyBot-Tests/wiki/Programming-from-Linux-(via-DFU)
