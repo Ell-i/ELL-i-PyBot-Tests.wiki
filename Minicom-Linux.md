@@ -14,6 +14,7 @@ Type "dmesg | grep tty" (this command lists the devices). Check for a ttyACM0 li
 
 * Now go back to the terminal where minicom is already open.
 * Select "serial port setup"
+
   : Change option A (device) to "/dev/ttyACM0" (case sensitive!)
   : 115200 baud (38400 for STR7)
 
