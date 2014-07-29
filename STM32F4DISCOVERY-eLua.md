@@ -91,8 +91,13 @@ You will see stm32f4discovery .bin & .elf files in the directory. Your elua firm
 
 The firmware can be uploaded to the device and programming over USB OTG DFU is possible using [dfu-util][11]. Holding BOOT0 high and BOOT1=PB2 low during reset, and keeping the USART and CAN lines quiescent, should bring up a DFU bootloader on the USB micro-AB port of stm32f4discovery board. For using dfu-util, pleases refer to [Programming via DFU][12].
 
-Remove the BOOT0 jumper and press reset. You should now be able to fire up a terminal emulator (i.e. minicom) on /dev/ttyACM0. For more information regarding serial connection between Linux and MCU board, please refer to [eLua over Serial Connection][13] and [Setting Minicom on Linux][14].
+Remove the BOOT0 jumper and press reset. For more information regarding serial connection between Linux and MCU board, please refer to [eLua over Serial Connection][13] and [Setting Minicom on Linux][14]. You should now be able to fire up a terminal emulator (i.e. minicom) on /dev/ttyACM0. 
 
+`minicom -D STM32F4DISCOVERY`
+
+Running your scripts compiled in romfs/ folder in the firmware image is as simple as:
+
+`lua ./romfs/<your script file>`
 
 [1]:  https://github.com/Ell-i/Runtime/wiki/Compiling-and-development-environment-setup
 [2]:  http://www.eluaproject.net/doc/master/en_toolchains.html
