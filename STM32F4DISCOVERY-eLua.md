@@ -55,7 +55,7 @@ then build the cross compiler [luac][9]
 
 To use ROMFS, all you have to do is copy the files you need on your eLua image to the romfs/ directory. The build system will automatically take care of including the files in romfs/ in your eLua image. So all that’s left to do is build eLua after configuration.
 
-### Configuring eLua Binary Image File
+### Configuring eLua Firmware Image File
 
 The elua provides a configurator to configure elua image by specifying the various modules and components that will be part of the eLua firmware image, as well as their specific parameters. The configurator works by reading a Lua based board configuration file and generating the corresponding C header file. For more information, please refer to [eLua Configuration][6]. 
 
@@ -71,7 +71,7 @@ The source code from [eLua][3] already contains the configurator file ***stm32f4
 
 We need to change the ***rpc*** section in components from uart=0 to "cdc" in file stm32f4discovery.lua e.g. rpc = { uart = "cdc", speed = 115200 }. The serial connection from desktop to stm32f4discovey board's UART is connected through a micro-usb cable. For knowledge about ***cdc***, please refer to [Communication Device Class][7]. We will be needing the *remote procedure call* for client/server communication between host (Linux) and MCU (stm32f4discovery).
 
-### Building eLua Binary Image File
+### Building eLua Firmware Image File
 
 Invoke the build system *build_elua.lua* with the [right arguments][10]. For stm32f4discovery, the build system can be invoked for ***standard*** boot as:
 
