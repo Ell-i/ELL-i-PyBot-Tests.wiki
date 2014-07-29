@@ -16,8 +16,11 @@ Type "dmesg | grep tty" (this command lists the devices). Check for a ttyACM0 li
 * Select "serial port setup"
 
 Change option A (device) to "/dev/ttyACM0" (case sensitive!)
+
 115200 baud (38400 for STR7)
+
 8N1 (8 data bits, no parity, one stop bit).
+
 flow control: none, unless your eLua image is configured to use hardware flow control
 
 * Go back to main menu and select "save as STM32F4DISCOVERY"
