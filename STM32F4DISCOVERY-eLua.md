@@ -66,4 +66,4 @@ We need to change the ***rpc*** section in components from uart=0 to "cdc" in fi
 [4]: http://www.eluaproject.net/get-started/downloads
 [5]: https://github.com/Ell-i/Wiki/wiki/Git-Tutorial
 [6]: http://www.eluaproject.net/doc/master/en_configurator.html#manualedit
-[7]: 
+[7]: https://github.com/Ell-i/ELL-i-PyBot-Tests/wiki/Communication-Device-Class
