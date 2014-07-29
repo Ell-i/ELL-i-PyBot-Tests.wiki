@@ -107,4 +107,4 @@ Remove the BOOT0 jumper and press reset. You should now be able to fire up a ter
 [11]: http://dfu-util.gnumonks.org/
 [12]: https://github.com/Ell-i/ELL-i-PyBot-Tests/wiki/Programming-from-Linux-(via-DFU)
 [13]: http://www.eluaproject.net/doc/master/en_using.html#uart
-[14]: 
+[14]: https://github.com/Ell-i/ELL-i-PyBot-Tests/wiki/Minicom-Linux
