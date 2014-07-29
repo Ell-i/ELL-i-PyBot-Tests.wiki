@@ -81,13 +81,17 @@ and for ***rpc*** boot as:
 
 `lua build_elua.lua board=stm32f4discovery romfs=compile boot=luarpc prog`
 
-With ***rpc*** boot, we can make use of [luaRPC module][17] for testing the device from Linux.
-
 The build can be cleaned as above command with -c option at the end of command line e.g.:
 
 `lua build_elua.lua board=stm32f4discovery romfs=compile boot=luarpc prog -c`
 
 You will see stm32f4discovery .bin & .elf files in the directory. Your elua firmware is ready for device upload.
+
+With ***rpc*** boot, we can make use of [luaRPC module][17] for testing the device from Linux. The luaRPC interpreter can be build from the elua base directory using command as:
+
+`lua rpc-lua.lua`
+
+You should get a file called luarpc in the same directory which, when started, should give you a normal Lua interpreter with a built-in rpc module.
 
 ### Device Firmware Upload
 
