@@ -9,6 +9,9 @@ You need a few packages installed to build eLua:
 Please refer to [Runtime Setup and Toolchain][1]. For more general information about eLua toolchains, please refer to [eLua Toolchain Instructions][2].
 
 2. Lua
+
+`sudo apt-get install lua5.1`
+
 3. Luarocks
 4. luafilesystem
 5. lpack
