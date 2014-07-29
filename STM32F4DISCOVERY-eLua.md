@@ -4,8 +4,9 @@ The following sections describe the elua build environment setup on Linux (Ubunt
 ### Building eLua in Linux
 You need a few packages installed to build eLua:
 
-1. Toolchain:
-Please refer to [Runtime Setup and Toolchain][1]. For more general information about eLua toolchains, please      refer to [eLua Toolchain Instructions][2].
+1. Toolchain
+    Please refer to [Runtime Setup and Toolchain][1]. For more general information about eLua toolchains, please       
+    refer to [eLua Toolchain Instructions][2].
 
 
 
