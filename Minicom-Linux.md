@@ -1,4 +1,4 @@
-**Setting minicom over Linux for the micro-usb port of stm32f4discovery board.
+**Setting minicom over Linux for the micro-usb port of stm32f4discovery board**.
 
 * Download minicom
 
