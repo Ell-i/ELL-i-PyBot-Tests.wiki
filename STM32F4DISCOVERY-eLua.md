@@ -7,7 +7,7 @@ You need a few packages installed to build eLua:
 
 * **Toolchain**
 
-Please refer to [Runtime Setup and Toolchain][1]. For more general information about eLua toolchains, please refer to [eLua Toolchain Instructions][2]. If you already have environment for Runtime and ARM toolchain binaries in the path, you may skip to next package installation.
+Please refer to [Runtime Setup and Toolchain][1]. For more general information about eLua toolchains, please refer to [eLua Toolchain Instructions][2]. If you already have environment for Runtime and ARM toolchain binaries in the path, you may skip to following package installations.
 
 * **lua**
 
