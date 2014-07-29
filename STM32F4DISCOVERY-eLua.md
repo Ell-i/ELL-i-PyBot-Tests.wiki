@@ -43,13 +43,18 @@ You may clone elua using [git][5]:
 
 `git clone git@github.com:elua/elua.git`
 
-### Configuring eLua
+### Configuring eLua Binary Image File
 
+The elua provides a configurator to configure elua image by specifying the various modules and components that will be part of the eLua firmware image, as well as their specific parameters. The configurator works by reading a Lua based board configuration file and generating the corresponding C header file. For more information, please refer to [eLua Configuration][6]. 
 
+The source code from [eLua][3] already contains the configurator file ***stm32f4discovery.lua*** in /boards/known for stm32f4discovery. It contains a number of sections:
 
+**cpu:**        the CPU of the board
+**components:** the components and their configuration
+**config:**     other configuration items
+**modules:**    list of Lua modules that will be part of the build
 
-
-
+We need to change the ***rpc*** section in components from uart=0 to "cdc" in file stm32f4discovery.lua e.g. rpc = { uart = "cdc", speed = 115200 }. The serial connection from desktop to stm32f4discovey board's UART is connected through a micro-usb cable. For knowledge about ***cdc***, please refer to [Communication Device Class][7]
 
 
 
@@ -60,3 +65,5 @@ You may clone elua using [git][5]:
 [3]: https://github.com/elua/elua
 [4]: http://www.eluaproject.net/get-started/downloads
 [5]: https://github.com/Ell-i/Wiki/wiki/Git-Tutorial
+[6]: http://www.eluaproject.net/doc/master/en_configurator.html#manualedit
+[7]: 
