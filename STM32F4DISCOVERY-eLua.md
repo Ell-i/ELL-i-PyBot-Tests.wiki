@@ -43,6 +43,16 @@ You may clone elua using [git][5]:
 
 `git clone git@github.com:elua/elua.git`
 
+### Configuring eLua
+
+
+
+
+
+
+
+
+
 
 
 [1]: https://github.com/Ell-i/Runtime/wiki/Compiling-and-development-environment-setup
