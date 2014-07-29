@@ -10,6 +10,7 @@ Please refer to [Runtime Setup and Toolchain][1]. For more general information a
 
 2. Lua
 
+Lua should be installed in your environment.
 `sudo apt-get install lua5.1`
 
 3. Luarocks
