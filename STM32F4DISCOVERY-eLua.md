@@ -37,11 +37,23 @@ If you’re building for the i386 platform, you’ll also need *nasm*.
 
 `sudo apt-get install nasm`
 
+* **GCC**
+
+If you want to use the ROMFS precompile feature (see [here][8] for details) you need to build an image of the eLua cross compiler, and you need an i386 toolchain for this. It should be already installed, but if you want to be on the safe side do this:
+
+`sudo apt-get install build-essential`
+
 After installing these packages, please refer to [eLua Git Repository][3] for cloning the latest eLua version to build elau binary from source code. For more general information about other MCU boards and already built binaries, please refer to [eLua Download][4]
 
 You may clone elua using [git][5]:
 
 `git clone git@github.com:elua/elua.git`
+
+then build the cross compiler [luac][9]
+
+`lua cross-lua.lua`
+
+To use ROMFS, all you have to do is copy the files you need on your eLua image to the romfs/ directory. The build system will automatically take care of including the files in romfs/ in your eLua image. So all that’s left to do is build eLua after configuration.
 
 ### Configuring eLua Binary Image File
 
@@ -70,3 +82,5 @@ We need to change the ***rpc*** section in components from uart=0 to "cdc" in fi
 [5]: https://github.com/Ell-i/Wiki/wiki/Git-Tutorial
 [6]: http://www.eluaproject.net/doc/master/en_configurator.html#manualedit
 [7]: https://github.com/Ell-i/ELL-i-PyBot-Tests/wiki/Communication-Device-Class
+[8]: http://www.eluaproject.net/doc/master/en_arch_romfs.html
+[9]: http://www.eluaproject.net/doc/master/en_using.html#cross
