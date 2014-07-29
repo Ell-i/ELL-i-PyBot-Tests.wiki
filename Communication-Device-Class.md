@@ -25,7 +25,7 @@ The CDC implementation in the USB Component has the following features and limit
 
 The CDC Subclass for PSTN devices document describes the nine available request types for the Abstract Control Model. Other requests, specific to the CDC class are not supported for a CDC ACM USB Device and will generate a Stall condition.
 
-Descriptor Requirements
+### Descriptor Requirements
 
 The following descriptors are required in an USB CDC (ACM) Device:
 
