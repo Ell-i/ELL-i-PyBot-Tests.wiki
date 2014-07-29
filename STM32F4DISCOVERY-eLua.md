@@ -81,6 +81,8 @@ and for ***rpc*** boot as:
 
 `lua build_elua.lua board=stm32f4discovery romfs=compile boot=luarpc prog`
 
+With ***rpc*** boot, we can make use of [luaRPC module][17] for testing the device from Linux.
+
 The build can be cleaned as above command with -c option at the end of command line e.g.:
 
 `lua build_elua.lua board=stm32f4discovery romfs=compile boot=luarpc prog -c`
@@ -115,3 +117,4 @@ Running your scripts compiled in romfs/ folder in the firmware image is as simpl
 [14]: https://github.com/Ell-i/ELL-i-PyBot-Tests/wiki/Minicom-Linux
 [15]: http://www.eluaproject.net/doc/master/en_using.html#shell
 [16]: http://wiki.eluaproject.net/STM32F4DISCOVERY
+[17]: http://www.eluaproject.net/doc/master/en_using.html#rpc
