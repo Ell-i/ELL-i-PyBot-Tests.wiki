@@ -8,13 +8,13 @@ You need a few packages installed to build eLua:
 
 Please refer to [Runtime Setup and Toolchain][1]. For more general information about eLua toolchains, please refer to [eLua Toolchain Instructions][2].
 
-* **Lua**
+* **lua**
 
 Lua should be installed in your environment.
 
 `sudo apt-get install lua5.1`
 
-* **Luarocks**
+* **luarocks**
 
 A simple package manager for Lua.
 
