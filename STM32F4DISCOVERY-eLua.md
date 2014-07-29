@@ -49,10 +49,21 @@ The elua provides a configurator to configure elua image by specifying the vario
 
 The source code from [eLua][3] already contains the configurator file ***stm32f4discovery.lua*** in /boards/known for stm32f4discovery. It contains a number of sections:
 
-**cpu:**        the CPU of the board
-**components:** the components and their configuration
-**config:**     other configuration items
-**modules:**    list of Lua modules that will be part of the build
+**cpu:**        
+
+The CPU of the board
+
+**components:** 
+
+The components and their configuration
+
+**config:**    
+
+Other configuration items
+
+**modules:**    
+
+List of Lua modules that will be part of the build
 
 We need to change the ***rpc*** section in components from uart=0 to "cdc" in file stm32f4discovery.lua e.g. rpc = { uart = "cdc", speed = 115200 }. The serial connection from desktop to stm32f4discovey board's UART is connected through a micro-usb cable. For knowledge about ***cdc***, please refer to [Communication Device Class][7]
 
