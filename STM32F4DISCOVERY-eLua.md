@@ -11,14 +11,30 @@ Please refer to [Runtime Setup and Toolchain][1]. For more general information a
 2. Lua
 
 Lua should be installed in your environment.
+
 `sudo apt-get install lua5.1`
 
 3. Luarocks
-4. luafilesystem
-5. lpack
-6. md5
-7. nasm
 
+ A simple package manager for Lua.
+
+`sudo apt-get install luarocks`
+
+4. luafilesystem, lpack, md5
+
+Lua modules needed by the elua builder.
+
+```
+sudo luarocks install luafilesystem
+sudo luarocks install lpack
+sudo luarocks install md5
+```
+
+5. nasm
+
+if you’re building for the i386 platform, you’ll also need *nasm*.
+
+`sudo apt-get install nasm`
 
 
 
