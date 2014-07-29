@@ -73,7 +73,7 @@ We need to change the ***rpc*** section in components from uart=0 to "cdc" in fi
 
 ### Building eLua Binary Image File
 
-Invoke the build system *build_elua.lua* with the [right arguments][10]. For stm32f4discovery, the build system can be invoked for standard boot as:
+Invoke the build system *build_elua.lua* with the [right arguments][10]. For stm32f4discovery, the build system can be invoked for ***standard*** boot as:
 
 `lua build_elua.lua board=stm32f4discovery romfs=compile prog
 
@@ -84,6 +84,8 @@ and for ***rpc*** boot as:
 The build can be cleaned as above command with -c option at the end of command line e.g.:
 
 `lua build_elua.lua board=stm32f4discovery romfs=compile boot=luarpc prog -c`
+
+You will see stm32f4discovery .bin & .elf files in the directory. Your elua firmware is ready for device upload.
 
 [1]:  https://github.com/Ell-i/Runtime/wiki/Compiling-and-development-environment-setup
 [2]:  http://www.eluaproject.net/doc/master/en_toolchains.html
