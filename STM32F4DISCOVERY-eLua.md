@@ -75,7 +75,7 @@ We need to change the ***rpc*** section in components from uart=0 to "cdc" in fi
 
 Invoke the build system *build_elua.lua* with the [right arguments][10]. For stm32f4discovery, the build system can be invoked for ***standard*** boot as:
 
-`lua build_elua.lua board=stm32f4discovery romfs=compile prog
+`lua build_elua.lua board=stm32f4discovery romfs=compile prog`
 
 and for ***rpc*** boot as:
 
