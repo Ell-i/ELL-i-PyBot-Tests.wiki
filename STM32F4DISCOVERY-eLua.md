@@ -103,7 +103,12 @@ Remove the BOOT0 jumper and press reset. For more information regarding serial c
 
 Running your scripts compiled in romfs/ folder in the firmware image is as simple as:
 
-`lua ./romfs/<your script file>`
+`lua /rom/<your script file>.lc`
+
+
+
+
+
 
 [1]:  https://github.com/Ell-i/Runtime/wiki/Compiling-and-development-environment-setup
 [2]:  http://www.eluaproject.net/doc/master/en_toolchains.html
