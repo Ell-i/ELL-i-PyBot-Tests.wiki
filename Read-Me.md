@@ -123,7 +123,7 @@ If you have ***Robot Framework*** installed on your machine, you should change d
 ./Test_Name (e.g. ./TimeMillis)
 ```
 ***Note:*** 
-Please add the ***../Runtime/stm32/build*** path to the ***dllPath*** variable in the ***Utilities.py*** present in the test-scripts folder. Also, add the path to test-scripts folder to the ***PYTHONPATH*** variable in ***~/.bashrc*** file.
+Please add the ***../Runtime/stm32/build*** path to the ***DLLPATH*** variable in the ***Utilities.py*** present in the test-scripts folder. Also, add the path to test-scripts folder to the ***PYTHONPATH*** variable in ***~/.bashrc*** file.
 
 ```
 export PYTHONPATH=/path/to/test-scripts/
