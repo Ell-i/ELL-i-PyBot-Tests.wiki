@@ -29,7 +29,7 @@ If we would like the sigrok session to store the result in binary format to know
 ```
 $ sudo sigrok-cli --driver saleae-logic16 --samples 1 --channels 0 --output-format bits --output-file sigrok-output
 ```
-The resultant output from the micro-controller is stored in binary format in the file named **sigrok-output**.
+The resultant output from the micro-controller is stored in binary format in the file named *sigrok-output*.
 
 ### Robot Framework and Sigrok Integration
 
