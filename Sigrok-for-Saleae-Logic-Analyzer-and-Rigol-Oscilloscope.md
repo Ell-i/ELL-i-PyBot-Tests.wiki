@@ -65,7 +65,11 @@ Copy the following files to where your libsigrok installation expects them (usua
 * saleae-logic16-fpga-18.bitstream
 * saleae-logic16-fpga-33.bitstream
 
+### Sigrok for Rigol DS1052E Oscilloscope
 
+[Rigol DS1052E Oscilloscope][13]
+
+![alt text](http://www.sigrok.org/wimg/c/cf/Rigol_DS1052E.png "Rigol DS1052E")
 
 [1]:  http://www.sigrok.org/
 [2]:  http://www.sigrok.org/wiki/Supported_hardware
@@ -79,3 +83,4 @@ Copy the following files to where your libsigrok installation expects them (usua
 [10]: http://www.sigrok.org/wiki/Saleae_Logic16
 [11]: http://sigrok.org/gitweb/?p=sigrok-util.git;a=tree;f=firmware/saleae-logic16
 [12]: https://www.saleae.com/downloads
+[13]: http://www.sigrok.org/wiki/Rigol_DS1052E
