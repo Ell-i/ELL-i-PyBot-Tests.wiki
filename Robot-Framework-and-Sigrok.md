@@ -42,7 +42,9 @@ $ sigrok-cli --driver saleae-logic16 --show
 ```
 For example, for setting the sample rate we would execute the sigrok-cli with option *--device samplerate=1M*
 
+**Rigol Oscilloscope**
 
+Under progress ...
 
 ### Robot Framework and Sigrok Integration
 
