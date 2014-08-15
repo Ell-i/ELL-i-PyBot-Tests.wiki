@@ -16,7 +16,16 @@ Each of the above sub-projects have its own [Build Requirements][3]
 
 ### Building sigrok for Linux
 
-The above sub-projects can be [Build and Installed on Linux][4]. The main sub-projects that are used are ***sigrok-cli*** and ***PulseView***
+The above sub-projects can be [Build and Installed on Linux][4]. 
+
+**Install the udev rules file**
+
+These steps prevent the need to run libsigrok frontends as superuser. Copy the udev rules file from libsigrok/contrib/z60_libsigrok.rules to /etc/udev/rules.d/ (or where-ever your distribution stores udev rules files). Restart udev: 
+
+```
+$ sudo /etc/init.d/udev restart
+```
+The main frontends that are used are ***sigrok-cli*** and ***PulseView***
 
 * **PulseView**
 
