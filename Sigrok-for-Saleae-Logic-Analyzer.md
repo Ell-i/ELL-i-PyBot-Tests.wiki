@@ -49,6 +49,10 @@ $ sigrok-fwextract-saleae-logic16 Logic
 ```
 Copy the following files to where your libsigrok installation expects them (usually ***/usr/local/share/sigrok-firmware***) and they will be found and used automatically by the libsigrok saleae-logic16 driver.
 
+* saleae-logic16-fx2.fw
+* saleae-logic16-fpga-18.bitstream
+* saleae-logic16-fpga-33.bitstream
+
 
 
 [1]:  http://www.sigrok.org/
