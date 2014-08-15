@@ -44,6 +44,11 @@ For example, for setting the sample rate we would execute the sigrok-cli with op
 
 **Rigol Oscilloscope**
 
+To know the rigol DS1052E oscilloscope configuration options, execute
+
+```
+$ sigrok-cli --driver rigol-ds --show
+```
 Under progress ...
 
 ### Robot Framework and Sigrok Integration
