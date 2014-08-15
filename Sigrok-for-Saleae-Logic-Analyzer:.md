@@ -30,7 +30,7 @@ PulseView is a Qt based logic analyzer GUI frontend for sigrok.
 Sigrok-cli is another frontend for sigrok as [command-line interpreter][5]
 
 
-### Sigrok for Saleae Logic8 and Saleae Logic16
+### Sigrok-cli for Saleae Logic8 and Saleae Logic16
 
 
 [1]: http://www.sigrok.org/
