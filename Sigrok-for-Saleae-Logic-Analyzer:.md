@@ -38,7 +38,7 @@ Sigrok-cli is another frontend for sigrok as [command-line interpreter][5]
 
 [Saleae 16-channel Logic][10]
 
-Please note that sigrok support for saleae 16-channel logic analyzer requires following extra steps along with building the sigrok sub-projects mentioned above:
+Please note that sigrok support for saleae 16-channel logic analyzer requires following extra step along with building the sigrok sub-projects mentioned above:
 
 **Firmware and FPGA bitstream usage**
 
