@@ -17,7 +17,19 @@ To know more information about the options to be used for the provided commands 
 ```
 $ sigrok-cli --version
 ```
-Other commands can be used according to the user's need by consulting the sigrok-cli reference manual provided in the [Sigrok and Setup][1] wiki page.
+Other commands can be used according to the user's need by consulting the sigrok-cli reference manual provided in the [Sigrok and Setup][1] wiki page. For example, calling the saleae 16-channel logic analyzer to sample the output from micro-controller connected to channel 0 using sigrok, we would execute
+
+```
+$ sudo sigrok-cli --driver saleae-logic16 --samples 1 --channels 0
+```
+The above command initiates sigrok session for the saleae 16-channel logic analyzer with appropriate device driver, the sigrok session samples the output (in above case only 1 sample) at channel 0.
+
+If we would like the sigrok session to store the result in binary format to know micro-controller output, we would execute
+
+```
+$ sudo sigrok-cli --driver saleae-logic16 --samples 1 --channels 0 --output-format bits --output-file sigrok-output
+```
+The resultant output from the micro-controller is stored in binary format in the file named **sigrok-output**.
 
 ### Robot Framework and Sigrok Integration
 
