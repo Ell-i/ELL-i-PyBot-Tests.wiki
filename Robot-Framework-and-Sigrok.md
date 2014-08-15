@@ -31,6 +31,13 @@ $ sudo sigrok-cli --driver saleae-logic16 --samples 1 --channels 0 --output-form
 ```
 The resultant output from the micro-controller is stored in binary format in the file named *sigrok-output*.
 
+To know the saleae 16-channel logic analyzer configuration options, execute
+
+```
+$ sigrok-cli --driver saleae-logic16 --show
+```
+For example, for setting the sample rate we would execute the sigrok-cli with option *--device samplerate=1M*
+
 ### Robot Framework and Sigrok Integration
 
 Under progress ...
