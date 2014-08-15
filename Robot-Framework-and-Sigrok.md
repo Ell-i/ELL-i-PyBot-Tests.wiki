@@ -17,7 +17,11 @@ To know more information about the options to be used for the provided commands 
 ```
 $ sigrok-cli --version
 ```
-Other commands can be used according to the user's need by consulting the sigrok-cli reference manual provided in the [Sigrok and Setup][1] wiki page. For example, calling the saleae 16-channel logic analyzer to sample the output from micro-controller connected to channel 0 using sigrok, we would execute
+Other commands can be used according to the user's need by consulting the sigrok-cli reference manual provided in the [Sigrok and Setup][1] wiki page.
+
+**Saleae Logic Analyzer**
+
+For example, calling the saleae 16-channel logic analyzer to sample the output from micro-controller connected to channel 0 using sigrok, we would execute
 
 ```
 $ sudo sigrok-cli --driver saleae-logic16 --samples 1 --channels 0
@@ -37,6 +41,8 @@ To know the saleae 16-channel logic analyzer configuration options, execute
 $ sigrok-cli --driver saleae-logic16 --show
 ```
 For example, for setting the sample rate we would execute the sigrok-cli with option *--device samplerate=1M*
+
+
 
 ### Robot Framework and Sigrok Integration
 
