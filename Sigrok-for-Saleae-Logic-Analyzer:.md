@@ -22,7 +22,7 @@ The above sub-projects can be [build and installed on Linux][4]. The main sub-pr
 
 PulseView is a Qt based logic analyzer GUI for sigrok.
 
-![image](/home/asif/Ell-i-Working-Data/Sigrok/Sigrok-PulseView.png)
+![image](http://www.sigrok.org/wiki/File:20121006-scroll-bars.png "Pulse View")
 
 [1]: http://www.sigrok.org/
 [2]: http://www.sigrok.org/wiki/Supported_hardware
