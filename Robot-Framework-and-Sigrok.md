@@ -54,4 +54,4 @@ Testing digital output from the micro-controller through robot framework using s
 
 
 
-[1]: https://github.com/Ell-i/ELL-i-PyBot-Tests/wiki/Sigrok-for-Saleae-Logic-Analyzer
+[1]: https://github.com/Ell-i/ELL-i-PyBot-Tests/wiki/Sigrok-for-Saleae-Logic-Analyzer-and-Rigol-Oscilloscope
