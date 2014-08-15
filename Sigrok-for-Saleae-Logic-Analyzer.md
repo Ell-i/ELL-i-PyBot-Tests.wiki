@@ -30,11 +30,11 @@ The above sub-projects can be [Build and Installed on Linux][4]. The main sub-pr
 Sigrok-cli is another frontend for sigrok as [Command-line Interpreter][5]
 
 
-### Sigrok-cli for Saleae 8-channel Logic
+### Sigrok for Saleae 8-channel Logic
 
 [Saleae 8-channel Logic][9]
 
-### Sigrok-cli for Saleae 16-channel Logic
+### Sigrok for Saleae 16-channel Logic
 
 [Saleae 16-channel Logic][10]
 
