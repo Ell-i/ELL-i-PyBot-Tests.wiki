@@ -1,6 +1,6 @@
 ### Sigrok device support
 
-[Sigrok][1] is a portable and cross-platform signal analysis software suite that support various [device types][2]. It also supports various [Input/Output file formats][6], [Protocol Decoders][7] and various frontends such as [PulseView][8] and [Sigrok-cli][5]. The pulseview can be used as GUI and sigrok-cli can be used as an command line interpreter for more flexibility and configuration settings regarding the signal analysis from the supported devices.
+[Sigrok][1] is a portable and cross-platform signal analysis software suite that support various [Device Types][2]. It also supports various [Input/Output file formats][6], [Protocol Decoders][7] and various frontends such as [PulseView][8] and [Sigrok-cli][5]. The pulseview can be used as GUI and sigrok-cli can be used as an command line interpreter for more flexibility and configuration settings regarding the signal analysis from the supported devices.
 
 ### Sigrok build requirements
 
@@ -11,12 +11,12 @@ The sigrok requires following sub-projects:
 * **sigrok-cli**
 * **PulseView**
 
-Each of the above sub-projects have its own [build requirements][3]
+Each of the above sub-projects have its own [Build Requirements][3]
 
 
 ### Building sigrok for Linux
 
-The above sub-projects can be [build and installed on Linux][4]. The main sub-projects that are used are ***sigrok-cli*** and ***PulseView***
+The above sub-projects can be [Build and Installed on Linux][4]. The main sub-projects that are used are ***sigrok-cli*** and ***PulseView***
 
 * **PulseView**
 
@@ -27,7 +27,7 @@ The above sub-projects can be [build and installed on Linux][4]. The main sub-pr
 
 * **Sigrok-cli**
 
-Sigrok-cli is another frontend for sigrok as [command-line interpreter][5]
+Sigrok-cli is another frontend for sigrok as [Command-line Interpreter][5]
 
 
 ### Sigrok-cli for Saleae 8-channel Logic
@@ -42,7 +42,7 @@ Please note that sigrok support for saleae 16-channel logic analyzer requires fo
 
 **Firmware and FPGA bitstream usage**
 
-You can use the [sigrok-fwextract-saleae-logic16][11] tool to extract the FX2 firmware and the FPGA bitstreams required for using the Saleae Logic16. Download the [vendor-specific][12] software suite for saleae 16-channel logic analyzer and extract it. Copy the executable named ***Logic*** to the folder where you copied the above mentioned tool files. Then execute,
+You can use the [sigrok-fwextract-saleae-logic16][11] tool to extract the FX2 firmware and the FPGA bitstreams required for using the Saleae Logic16. Download the [Vendor Specific Software Suite][12] for saleae 16-channel logic analyzer and extract it. Copy the executable named ***Logic*** to the folder where you copied the above mentioned tool files. Then execute,
 
 ```
 $ sigrok-fwextract-saleae-logic16 Logic
