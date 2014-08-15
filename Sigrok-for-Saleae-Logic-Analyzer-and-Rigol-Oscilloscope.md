@@ -1,8 +1,8 @@
-### Sigrok device support
+### Sigrok Device Support
 
 [Sigrok][1] is a portable and cross-platform signal analysis software suite that support various [Device Types][2]. It also supports various [Input/Output file formats][6], [Protocol Decoders][7] and various frontends such as [PulseView][8] and [Sigrok-cli][5]. The pulseview can be used as GUI and sigrok-cli can be used as an command line interpreter for more flexibility and configuration settings regarding the signal analysis from the supported devices.
 
-### Sigrok build requirements
+### Sigrok Build Requirements
 
 The sigrok requires following sub-projects:
 
@@ -14,7 +14,7 @@ The sigrok requires following sub-projects:
 Each of the above sub-projects have its own [Build Requirements][3]
 
 
-### Building sigrok for Linux
+### Building Sigrok for Linux
 
 The above sub-projects can be [Build and Installed on Linux][4]. 
 
