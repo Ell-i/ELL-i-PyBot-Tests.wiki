@@ -42,9 +42,13 @@ Sigrok-cli is another frontend for sigrok as [Command-line Interpreter][5].
 
 [Saleae 8-channel Logic][9]
 
+![alt text](http://www.sigrok.org/wimg/3/3f/Saleae_Logic.png "Saleae Logic8")
+
 ### Sigrok for Saleae 16-channel Logic
 
 [Saleae 16-channel Logic][10]
+
+![alt text](http://www.sigrok.org/wimg/a/aa/Saleae_Logic16_bottom.png "Saleae Logic16")
 
 Please note that sigrok support for saleae 16-channel logic analyzer requires following extra step along with building the sigrok sub-projects mentioned above:
 
