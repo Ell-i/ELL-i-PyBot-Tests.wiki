@@ -16,8 +16,13 @@ Each of the above sub-projects have its own [build requirements][3]
 
 ### Building sigrok for Linux
 
-The above sub-projects can be [build and installed on Linux][4]. The main sub-projects that are used 
+The above sub-projects can be [build and installed on Linux][4]. The main sub-projects that are used are ***sigrok-cli*** and ***PulseView***
 
+* **PulseView**
+
+PulseView is a Qt based logic analyzer GUI for sigrok.
+
+!image[](/home/asif/Ell-i-Working-Data/Sigrok/Sigrok-PulseView.png)
 
 [1]: http://www.sigrok.org/
 [2]: http://www.sigrok.org/wiki/Supported_hardware
