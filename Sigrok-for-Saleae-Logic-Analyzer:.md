@@ -30,14 +30,22 @@ The above sub-projects can be [build and installed on Linux][4]. The main sub-pr
 Sigrok-cli is another frontend for sigrok as [command-line interpreter][5]
 
 
-### Sigrok-cli for Saleae Logic8 and Saleae Logic16
+### Sigrok-cli for Saleae 8-channel Logic
+
+[Saleae 8-channel Logic][9]
+
+### Sigrok-cli for Saleae 16-channel Logic
+
+[Saleae 16-channel Logic][10]
 
 
-[1]: http://www.sigrok.org/
-[2]: http://www.sigrok.org/wiki/Supported_hardware
-[3]: http://www.sigrok.org/wiki/Building
-[4]: http://www.sigrok.org/wiki/Linux
-[5]: http://www.sigrok.org/wiki/Sigrok-cli
-[6]: http://www.sigrok.org/wiki/Input_output_formats
-[7]: http://www.sigrok.org/wiki/Protocol_decoders
-[8]: http://www.sigrok.org/wiki/PulseView
+[1]:  http://www.sigrok.org/
+[2]:  http://www.sigrok.org/wiki/Supported_hardware
+[3]:  http://www.sigrok.org/wiki/Building
+[4]:  http://www.sigrok.org/wiki/Linux
+[5]:  http://www.sigrok.org/wiki/Sigrok-cli
+[6]:  http://www.sigrok.org/wiki/Input_output_formats
+[7]:  http://www.sigrok.org/wiki/Protocol_decoders
+[8]:  http://www.sigrok.org/wiki/PulseView
+[9]:  http://www.sigrok.org/wiki/Saleae_Logic
+[10]: http://www.sigrok.org/wiki/Saleae_Logic16
