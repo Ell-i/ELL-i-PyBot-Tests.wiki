@@ -36,6 +36,16 @@ Sigrok-cli is another frontend for sigrok as [command-line interpreter][5]
 
 ### Sigrok-cli for Saleae 16-channel Logic
 
+Please note that sigrok support for saleae 16-channel logic analyzer requires following extra steps along with building the sigrok sub-projects mentioned above:
+
+* **Firmware and FPGA bitstream usage**
+
+You can use the [sigrok-fwextract-saleae-logic16][11] tool to extract the FX2 firmware and the FPGA bitstreams required for using the Saleae Logic16. Download the [vendor-specific][12] software suite for saleae 16-channel logic analyzer and extract it. Copy the executable named ***Logic*** to the folder where you copied the above mentioned tool files. Then execute,
+
+'''
+sigrok-fwextract-saleae-logic16 Logic
+'''
+
 [Saleae 16-channel Logic][10]
 
 
@@ -49,3 +59,5 @@ Sigrok-cli is another frontend for sigrok as [command-line interpreter][5]
 [8]:  http://www.sigrok.org/wiki/PulseView
 [9]:  http://www.sigrok.org/wiki/Saleae_Logic
 [10]: http://www.sigrok.org/wiki/Saleae_Logic16
+[11]: http://sigrok.org/gitweb/?p=sigrok-util.git;a=tree;f=firmware/saleae-logic16
+[12]: https://www.saleae.com/downloads
