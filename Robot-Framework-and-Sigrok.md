@@ -1,6 +1,6 @@
 ### Sigrok for Test Suites
 
-This wiki explains usage of sigrok for hardware access from and feedback to robot framework. The [Sigrok and Setup][1] wiki page contains more details about sigrok.
+This wiki explains usage of sigrok for hardware access from and feedback to robot framework. The [Sigrok for Saleae Logic Analyzer and Rigol Oscilloscope][1] wiki page contains more details about sigrok.
 
 The sigrok-cli is used as a command line interpreter to analyze signal from the supported devices. The sigrok commands can be seen by executing,
 
@@ -17,7 +17,7 @@ To know more information about the options to be used for the provided commands 
 ```
 $ sigrok-cli --version
 ```
-Other commands can be used according to the user's need by consulting the sigrok-cli reference manual provided in the [Sigrok and Setup][1] wiki page.
+Other commands can be used according to the user's need by consulting the sigrok-cli reference manual provided in the [Sigrok for Saleae Logic Analyzer and Rigol Oscilloscope][1] wiki page.
 
 **Saleae Logic Analyzer**
 
