@@ -4,7 +4,7 @@ The test repository contains ***test library scripts*** and ***run scripts*** an
 
 For stm32f4discovery board eLua setup, please refer to [***STM32F4Discovery eLua***][4]
 
-For sigrok setup for logic analyzer and oscilloscope, please refer to [***Sigrok for Logic Analyzer and Oscilloscope***][5]
+For using sigrok setup with robot framework, please refer to [***Sigrok and Robot Framework***][5]
 
 [1]: https://github.com/Ell-i/ELL-i-PyBot-Tests/wiki/Read-Me
 [2]: https://github.com/Ell-i/ELL-i-PyBot-Tests
