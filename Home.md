@@ -6,6 +6,10 @@ For stm32f4discovery board eLua setup, please refer to [***STM32F4Discovery eLua
 
 For using sigrok setup with robot framework, please refer to [***Robot Framework and Sigrok***][5]
 
+
+
+![Ell-i Test Framework](https://raw.githubusercontent.com/Ell-i/ELL-i-PyBot-Tests/master/elli-test-framework.bmp)
+
 [1]: https://github.com/Ell-i/ELL-i-PyBot-Tests/wiki/Read-Me
 [2]: https://github.com/Ell-i/ELL-i-PyBot-Tests
 [3]: https://github.com/Ell-i/ELL-i-PyBot-Tests/wiki
