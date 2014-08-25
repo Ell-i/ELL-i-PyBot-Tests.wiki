@@ -71,19 +71,22 @@ Using the 32-bit ***Python*** for installing the above packages, the binaries wi
 ### Repository Folder Structure
 The git repository for tests itself contains the following folders:
 
-* /run-tests
 * /test-scripts
 * /test-suites
 
-Where the /test-suites folder contains sub-folder for its own repository such as:
+Where the /test-scripts folder contains sub-folder for hardware and emulator test libraries, such as:
 
-* /ELL-i-PyBot-Tests.wiki
+* /test-scripts/emulator
+* /test-scripts/hardware
 
 **Note**
 For using ***.rest*** file format, please install ***docutils*** package in your Linux Environment as mentioned earlier.
 
-### Test Library Scripts and Emulator Shared Library
-Please save a copy of **libemulator.so** to the root directory of robot framework folder structure. The test scripts for the test suites are written using python programming language ***.py*** extension. For using the 32-bit ***Python*** for the tests library to load 32-bit ***Emulator*** shared dynamic library using ***Python*** *ctypes* module and also to run the test suites from tests scripts using the ***Pybot***, please add the path to 32-bit ***Python*** in the beginning of the these scripts as:
+### Test Library Scripts, Path to Binaries and Emulator Shared Library
+
+The shared emulator library **libemulator.so** is present in the /Runtime/stm32/build folder and the absolute path to /Runtime can be given as command-line argument to the **run-tests.sh** shell script. The path to the binaries such as 32-bit **python** and **pybot** can also be given as command-line argument to the shell script. The **pybot** is called from the shell script for executing the test suites. The path to test library scripts can be given as argument to the pybot using **--pythonpath** option. For details, please read the shell script.
+
+The test scripts for the test suites are written using python programming language ***.py*** extension. For using the 32-bit ***Python*** for the tests library to load 32-bit ***Emulator*** shared dynamic library using ***Python*** *ctypes* module and also to run the test suites from tests scripts using the ***Pybot***, please add the path to 32-bit ***Python*** in the beginning of the these scripts as:
 
 ```
 #!/opt/pym32/bin/python
@@ -95,33 +98,38 @@ Each file in the wiki Pages (except for ***Home*** and ***Read Me*** pages) corr
 ### Git Cloning
 For more information on git please refer to [Git Tutorial][13]. This section describes cloning the above repository structure into your local machine:
 
-The whole of ELL-i-PyBot-Tests as of now needs be git cloned to a certain folder structure:
-
 ```
 cd ~
-mkdir Ell-i
-cd Ell-i
 git clone git@github.com:Ell-i/ELL-i-PyBot-Tests.git
-cd ELL-i-PyBot-Tests
-mkdir test-suites
-cd test-suites
-git clone git@github.com:Ell-i/ELL-i-PyBot-Tests.wiki.git
 ```
-Note the ***.wiki.*** part in clone URL for wiki pages. Also, the folders, such as ***/test-suites/*** which contains the wiki repository (requires its own commit, pull and push), ***test-results*** which is made locally after running the test suites and ***/arduino-functions/build/*** which contains ***.o*** & ***.so*** files are added to the ***.gitignore*** file, so that they are not committed to the repository and stay local to your machine.
+The folder ***test-results*** which is made locally after running the test suites is added to the ***.gitignore*** file, so that it is not committed to the repository and stay local to your machine.
 
 ```
 # ELL-i Robot Framework
-test-suites/
 test-results/
 ```
 ### Run Tests
 The test data in test suites containing different cases and the test library scripts written for them in python have been targeted for its usage in ***Robot Framework Automation Testing***. For running the test cases on ***Robot Framework***, you should have it installed and configured on your local machine. For more information about ***Robot Framework*** please visit [Robot Framework][4].
 
-If you have ***Robot Framework*** installed on your machine, you should change directory to ***/absolute path to/ELL-i-PyBot-Tests/run-tests/*** and running test cases is as simple as running python scripts in Linux Command Line Interface e.g. Terminal/bash login session:
+If you have ***Robot Framework*** installed on your machine, you should change directory to ***/absolute path to/ELL-i-PyBot-Tests/***. The robot framework test suites are run using the shell script **run-tests.sh**. Linux Command Line Interface, the shell script can be used as:
 
 ```
-./Test_Name (e.g. ./TimeMillis)
+./run-tests.sh <PLATFORM> <path/to/elli-runtime> <path/to/binaries> <COMMAND>
 ```
+* PLATFORM corresponds to:
+  - emulator
+  - hardware
+
+* COMMAND can be:
+  - list
+  - help
+  - run-all
+  - run
+
+
+
+e.g.
+
 ***Note:*** 
 Please add the ***../Runtime/stm32/build*** path to the ***DLLPATH*** variable in the ***Utilities.py*** present in the test-scripts folder. Also, add the path to test-scripts folder to the ***PYTHONPATH*** variable in ***~/.bashrc*** file.
 
