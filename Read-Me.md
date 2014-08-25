@@ -121,22 +121,37 @@ If you have ***Robot Framework*** installed on your machine, you should change d
   - hardware
 
 * COMMAND can be:
-  - list
-  - help
-  - run-all
-  - run
+  - list (lists all the test suites)
+  - help (tells how to use shell script)
+  - run-all (runs all the test suites)
+  - run <name-of-test-suite> (run a test suite)
 
+If the command is **run**, the test suite name shall also be given to run the test suite.
 
+For example, the shell script can be used to run test suite, such as, **DigitalWrite** for emulator as follows:
 
-e.g.
+```
+./run-tests.sh emulator /home/asif/Ell-i-Working-Directory/Ell-i-Software-Development/Runtime/ /opt/pym32/bin/ run DigitalWrite
+```
+
+The shell script can be used to run test suite, such as, **DigitalWrite** for hardware as follows:
+
+```
+./run-tests.sh hardware /home/asif/Ell-i-Working-Directory/Ell-i-Software-Development/Runtime/ /opt/pym32/bin/ run DigitalWrite
+```
+
+For listing the test suites in the local directory, execute:
+
+```
+./run-tests.sh emulator /home/asif/Ell-i-Working-Directory/Ell-i-Software-Development/Runtime/ /opt/pym32/bin/ list
+```
 
 ***Note:*** 
-Please add the ***../Runtime/stm32/build*** path to the ***DLLPATH*** variable in the ***Utilities.py*** present in the test-scripts folder. Also, add the path to test-scripts folder to the ***PYTHONPATH*** variable in ***~/.bashrc*** file.
+The ***Runtime/stm32/build*** path to the ***DLLPATH*** variable is set in the ***Utilities.py*** present in the test-scripts hardware or emulator sub-folders. Also, the path to test-scripts folder is added to the ***PYTHONPATH*** variable by using --pythonpath option in the pybot. The pybot is used in shell script to execute the test suites.
 
-```
-export PYTHONPATH=/path/to/test-scripts/
-```
-For each test suite, executing a test suite as described above makes a separate folder with the name of test suite in local folder ***/test-results/*** which contains the test result files e.g. log.html, output.xml, report.html.
+For each test suite, executing a test suite as described above makes a separate folder with the name of test suite in local folder ***/test-results/emulator/*** or ***/test-results/hardware*** which contains the test result files e.g. log.html, output.xml, report.html.
+
+
 
 [1]: https://code.google.com/p/robotframework/wiki/Installation#Preconditions
 [2]: https://pypi.python.org/pypi/docutils
