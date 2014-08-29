@@ -42,6 +42,12 @@ $ sigrok-cli --driver saleae-logic16 --show
 ```
 For example, for setting the sample rate we would execute the sigrok-cli with option *--device samplerate=1M*
 
+Calling the saleae 8-channel logic analyzer to sample the output from micro-controller would require ***fx2lafw*** driver e.g.
+
+```
+sudo sigrok-cli --driver fx2lafw --samples 1 --channels 0 --output-format bits --output-file sigrok-output
+```
+
 **Rigol Oscilloscope**
 
 To know the rigol DS1052E oscilloscope configuration options, execute
