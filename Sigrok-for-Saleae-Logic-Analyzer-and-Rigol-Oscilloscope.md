@@ -42,6 +42,8 @@ Sigrok-cli is another frontend for sigrok as [Command-line Interpreter][5].
 
 [Saleae 8-channel Logic][9]
 
+Sigrok support for saleae 8-channel logic analyzer requires open-source [fx2lafw][14] firmware. It can be downloaded, built and installed or sigrok may use pre-built firmware files that can be used without having to build them from source. Just download the pre-built files and copy the files with ***.fw *** extension to /usr/local/share/sigrok-firmware/.
+
 ![alt text](http://www.sigrok.org/wimg/3/3f/Saleae_Logic.png "Saleae Logic8")
 
 ### Sigrok for Saleae 16-channel Logic
@@ -84,3 +86,4 @@ Copy the following files to where your libsigrok installation expects them (usua
 [11]: http://sigrok.org/gitweb/?p=sigrok-util.git;a=tree;f=firmware/saleae-logic16
 [12]: https://www.saleae.com/downloads
 [13]: http://www.sigrok.org/wiki/Rigol_DS1052E
+[14]: http://sigrok.org/wiki/Fx2lafw#Build_fx2lafw
