@@ -42,7 +42,7 @@ $ sigrok-cli --driver saleae-logic16 --show
 ```
 For example, for setting the sample rate we would execute the sigrok-cli with option *--device samplerate=1M*
 
-*Note:*
+**Note:**
 Calling the saleae 8-channel logic analyzer to sample the output from micro-controller would require ***fx2lafw*** driver e.g.
 
 ```
