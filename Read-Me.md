@@ -84,6 +84,8 @@ For using ***.rest*** file format, please install ***docutils*** package in your
 
 ### Test Library Scripts, Path to Binaries and Emulator Shared Library
 
+For the Ell-i **Runtime** build process for emulator, refer to [Ell-i build environment setup and compiling][15].
+
 After a successful build, the shared emulator library **libemulator.so** for a particular board is present in the /Runtime/stm32/tests/robot_library/emulator/ folder and the absolute path to /Runtime/stm32/ can be given as command-line argument to the **run-tests.sh** shell script. The path to the binaries such as 32-bit **python** and **pybot** can also be given as command-line argument to the shell script. The **pybot** is called from the shell script for executing the test suites.
 
 ### Test Data Suites
@@ -156,4 +158,5 @@ For each test suite, executing a test suite as described above makes a separate 
 [11]: https://pypi.python.org/pypi/robotframework
 [12]: https://github.com/Ell-i/Wiki/wiki/32-bit-dependencies-in-64-bit-Linux-environment
 [13]: https://github.com/Ell-i/Wiki/wiki/Git-Tutorial
-[14]: https://github.com/asifsardar26/Runtime/tree/feature-runtime-temp
+[14]: https://github.com/Ell-i/Runtime.git
+[15]: https://github.com/Ell-i/Runtime.wiki.git
