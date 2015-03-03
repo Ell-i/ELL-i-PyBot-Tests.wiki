@@ -10,9 +10,9 @@ Conventions about the test suites, scripts and repository structure are discusse
 
 ### Environment Setup Prerequisites
 
-- For using latest version (2.5 or higher) of ***Robot Framework*** test automation environment along with ***Python***, installing latest version (2.5 or higher) of ***Python*** is necessary. Latest version I am using is ***Python-2.7.6***.
+- For using latest version (2.5 or higher) of ***Robot Framework*** test automation environment along with ***Python***, installing latest version (2.5 or higher) of ***Python*** is necessary.
 
-- ***Robot Framework*** (version 2.7 or higher) needs to be installed. Package ***docutils*** is also necessary from *python documentation utilities for python* to read test suites written in ***.rest*** format. Please check latest version of ***docutils***, I am using version 0.11 from [docutils download][2].
+- ***Robot Framework*** (version 2.7 or higher) needs to be installed. Package ***docutils*** is also necessary from *python documentation utilities for python* to read test suites written in ***.rest*** format. Please check latest version of ***docutils***.
 
 - ***Ell-i/Runtime*** needs to be pull/fetched from git repository and then make with GCC toolchain. The successful build will create binaries for the Runtime & emulator. The build also contains the emulator shared library **libemulator.so** which can be loaded in the test scripts for testing purposes. The Ell-i/Runtime can be pulled/fetched from [Runtime][14].
 
