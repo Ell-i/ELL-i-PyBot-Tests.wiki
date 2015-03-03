@@ -3,7 +3,7 @@ Conventions about the test suites, scripts and repository structure are discusse
 
 * Environment Setup Prerequisites
 * Repository Folder Structure
-* Test Library Scripts and Emulator Shared Library
+* Emulator Shared Library
 * Test Data Suites
 * Git Cloning
 * Run Tests
