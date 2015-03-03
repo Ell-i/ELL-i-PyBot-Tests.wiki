@@ -105,8 +105,6 @@ The folder ***test-results*** which is made locally after running the test suite
 test-results/
 ```
 ### Run Tests
-The test data in test suites containing different cases and the test library scripts written for them in python have been targeted for its usage in ***Robot Framework Automation Testing***. For running the test cases on ***Robot Framework***, you should have it installed and configured on your local machine. For more information about ***Robot Framework*** please visit [Robot Framework][4].
-
 If you have ***Robot Framework*** installed on your machine, you should change directory to ***Runtime/robot_tests/***. The robot framework test suites are run using the shell script **run-tests.sh**. The shell script can be used as:
 
 ```
@@ -143,7 +141,7 @@ For listing the test suites in the local directory, execute:
 ```
 
 ***Note:*** 
-The ***Runtime/stm32/build*** path to the ***DLLPATH*** variable is set in the ***Utilities.py*** present in the test-scripts hardware or emulator sub-folders. Also, the path to test-scripts folder is added to the ***PYTHONPATH*** variable by using --pythonpath option in the pybot. The pybot is used in shell script to execute the test suites.
+The ***Runtime/stm32/tests/robot_library/<PLATFORM>/<VARIANT>/*** to the ***DLLPATH*** variable is set in the ***Utilities.py*** present in the test-scripts hardware or emulator sub-folders. Also, the path to test-scripts folder is added to the ***PYTHONPATH*** variable by using --pythonpath option in the pybot. The pybot is used in shell script to execute the test suites.
 
 For each test suite, executing a test suite as described above makes a separate folder with the name of test suite in local folder ***/test-results/emulator/*** or ***/test-results/hardware*** which contains the test result files e.g. log.html, output.xml, report.html.
 
