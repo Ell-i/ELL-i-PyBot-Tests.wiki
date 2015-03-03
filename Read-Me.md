@@ -84,13 +84,7 @@ For using ***.rest*** file format, please install ***docutils*** package in your
 
 ### Test Library Scripts, Path to Binaries and Emulator Shared Library
 
-The shared emulator library **libemulator.so** is present in the /Runtime/stm32/build folder and the absolute path to /Runtime can be given as command-line argument to the **run-tests.sh** shell script. The path to the binaries such as 32-bit **python** and **pybot** can also be given as command-line argument to the shell script. The **pybot** is called from the shell script for executing the test suites. The path to test library scripts can be given as argument to the pybot using **--pythonpath** option. For details, please read the shell script.
-
-The test scripts for the test suites are written using python programming language ***.py*** extension. For using the 32-bit ***Python*** for the tests library to load 32-bit ***Emulator*** shared dynamic library using ***Python*** *ctypes* module and also to run the test suites from tests scripts using the ***Pybot***, please add the path to 32-bit ***Python*** in the beginning of the these scripts as:
-
-```
-#!/opt/pym32/bin/python
-```
+After a successful build, the shared emulator library **libemulator.so** for a particular board is present in the /Runtime/stm32/tests/robot_library/emulator/ folder and the absolute path to /Runtime/stm32/ can be given as command-line argument to the **run-tests.sh** shell script. The path to the binaries such as 32-bit **python** and **pybot** can also be given as command-line argument to the shell script. The **pybot** is called from the shell script for executing the test suites.
 
 ### Test Data Suites
 Each file in the wiki Pages (except for ***Home*** and ***Read Me*** pages) corresponds to the test suites for **Arduino** reference libraries and **Ell-i Runtime**, each containing several test cases. The test data follows one of the ***Robot Framework*** test data syntax, such as re-structured text format ***.rest*** extension for creating ***Setting***, ***Variable***, ***Test Case*** and ***Keyword*** tables.
@@ -111,10 +105,10 @@ test-results/
 ### Run Tests
 The test data in test suites containing different cases and the test library scripts written for them in python have been targeted for its usage in ***Robot Framework Automation Testing***. For running the test cases on ***Robot Framework***, you should have it installed and configured on your local machine. For more information about ***Robot Framework*** please visit [Robot Framework][4].
 
-If you have ***Robot Framework*** installed on your machine, you should change directory to ***/absolute path to/ELL-i-PyBot-Tests/***. The robot framework test suites are run using the shell script **run-tests.sh**. Linux Command Line Interface, the shell script can be used as:
+If you have ***Robot Framework*** installed on your machine, you should change directory to ***Runtime/robot_tests/***. The robot framework test suites are run using the shell script **run-tests.sh**. The shell script can be used as:
 
 ```
-./run-tests.sh <PLATFORM> <path/to/elli-runtime> <path/to/binaries> <COMMAND>
+./run-tests.sh <PLATFORM> <VARIANT> <path/to/elli-runtime/> <path/to/python-and-pybot-binaries> <COMMAND> [parameter]
 ```
 * PLATFORM corresponds to:
   - emulator
@@ -128,22 +122,22 @@ If you have ***Robot Framework*** installed on your machine, you should change d
 
 If the command is **run**, the test suite name shall also be given to run the test suite.
 
-For example, the shell script can be used to run test suite, such as, **DigitalWrite** for emulator as follows:
+For example, the shell script can be used to run test suite, such as, **DigitalWrite** for ellduino emulator as follows:
 
 ```
-./run-tests.sh emulator /home/asif/Ell-i-Working-Directory/Ell-i-Software-Development/Runtime/ /opt/pym32/bin/ run DigitalWrite
+./run-tests.sh emulator ellduino /home/asif/Ell-i-Working-Directory/Ell-i-Software-Development/Runtime/ /opt/pym32/bin/ run DigitalWrite
 ```
 
-The shell script can be used to run test suite, such as, **DigitalWrite** for hardware as follows:
+The shell script can be used to run test suite, such as, **DigitalWrite** for ellduino hardware as follows:
 
 ```
-./run-tests.sh hardware /home/asif/Ell-i-Working-Directory/Ell-i-Software-Development/Runtime/ /opt/pym32/bin/ run DigitalWrite
+./run-tests.sh hardware ellduino /home/asif/Ell-i-Working-Directory/Ell-i-Software-Development/Runtime/ /opt/pym32/bin/ run DigitalWrite
 ```
 
 For listing the test suites in the local directory, execute:
 
 ```
-./run-tests.sh emulator /home/asif/Ell-i-Working-Directory/Ell-i-Software-Development/Runtime/ /opt/pym32/bin/ list
+./run-tests.sh <PLATFORM> <VARIANT> /home/asif/Ell-i-Working-Directory/Ell-i-Software-Development/Runtime/ /opt/pym32/bin/ list
 ```
 
 ***Note:*** 
