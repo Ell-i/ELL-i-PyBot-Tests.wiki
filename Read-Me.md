@@ -82,11 +82,11 @@ Where the /test-scripts folder contains sub-folder for hardware and emulator tes
 **Note**
 For using ***.rest*** file format, please install ***docutils*** package in your Linux Environment as mentioned earlier.
 
-### Test Library Scripts, Path to Binaries and Emulator Shared Library
+### Emulator Shared Library
 
 For the Ell-i **Runtime** build process for emulator, refer to [Ell-i build environment setup and compiling][15].
 
-After a successful build, the shared emulator library **libemulator.so** for a particular board is present in the /Runtime/stm32/tests/robot_library/emulator/ folder and the absolute path to /Runtime/stm32/ can be given as command-line argument to the **run-tests.sh** shell script. The path to the binaries such as 32-bit **python** and **pybot** can also be given as command-line argument to the shell script. The **pybot** is called from the shell script for executing the test suites.
+After a successful build, the shared emulator library **libemulator.so** for a particular board is present in the /Runtime/stm32/tests/robot_library/emulator/ folder.
 
 ### Test Data Suites
 Each file in the wiki Pages (except for ***Home*** and ***Read Me*** pages) corresponds to the test suites for **Arduino** reference libraries and **Ell-i Runtime**, each containing several test cases. The test data follows one of the ***Robot Framework*** test data syntax, such as re-structured text format ***.rest*** extension for creating ***Setting***, ***Variable***, ***Test Case*** and ***Keyword*** tables.
@@ -159,4 +159,4 @@ For each test suite, executing a test suite as described above makes a separate 
 [12]: https://github.com/Ell-i/Wiki/wiki/32-bit-dependencies-in-64-bit-Linux-environment
 [13]: https://github.com/Ell-i/Wiki/wiki/Git-Tutorial
 [14]: https://github.com/Ell-i/Runtime.git
-[15]: https://github.com/Ell-i/Runtime.wiki.git
+[15]: https://github.com/Ell-i/Runtime/wiki/Compiling-and-development-environment-setup
