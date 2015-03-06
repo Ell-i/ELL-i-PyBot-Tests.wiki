@@ -27,10 +27,7 @@ To customize, build and install 32-bit packages, you may need [32-bit Linux Depe
 The source code for 32-bit ***Python*** can be found from [32-bit Python Source Code][9]. For building and installing 32-bit ***Python*** from source code, you may need some packages. These can be installed either using GUI ***Synaptic Package Manager*** or ***Command Line Interface (CLI)***. The ***CLI*** uses ***apt-get install*** under ***Linux***. The ***apt-get install*** can be used in terminal/bash login session as: ***sudo apt-get install package-name***.
 
 ```
-sudo apt-get install zlib1g-dev lib32z1-dev libreadline-dev libreadline6-dev 
-lib32readline-dev lib32readline6-dev libgdm-dev libsqlite3-dev libgdbm-dev 
-libdbm-ocaml-dev libdb4o-cil-dev libx11-dev lib32bz2-dev libbz2-dev 
-libncurses5-dev lib32ncurses5-dev tk-dev
+sudo apt-get install zlib1g-dev lib32z1-dev libreadline-dev libreadline6-dev lib32readline-dev lib32readline6-dev libgdm-dev libsqlite3-dev libgdbm-dev libdbm-ocaml-dev libdb4o-cil-dev libx11-dev lib32bz2-dev libbz2-dev libncurses5-dev lib32ncurses5-dev tk-dev
 ```
 After installing the above packages, go to the downloaded source code directory of ***Python*** and execute:
 
