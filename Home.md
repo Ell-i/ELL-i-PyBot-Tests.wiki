@@ -8,7 +8,7 @@ For using sigrok setup with robot framework, please refer to [***Robot Framework
 
 
 
-![Ell-i Test Framework](https://raw.githubusercontent.com/Ell-i/ELL-i-PyBot-Tests/master/elli-test-framework.bmp)
+![Ell-i Test Framework](https://raw.githubusercontent.com/Ell-i/ELL-i-PyBot-Tests/master/doc/elli-test-framework.bmp)
 
 [1]: https://github.com/Ell-i/ELL-i-PyBot-Tests/wiki/Read-Me
 [2]: https://github.com/Ell-i/ELL-i-PyBot-Tests
